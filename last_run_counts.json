@@ -12,9 +12,10 @@
   "Bosch": 5178,
   "Buddyfit": 4,
   "Celonis": 256,
+  "Cisco": 202,
   "Databricks": 889,
   "Datadog": 392,
-  "Deliveroo": 197,
+  "Deliveroo": 198,
   "Devoteam": 992,
   "Ekimetrics": 27,
   "Elastic": 376,
@@ -26,6 +27,7 @@
   "Mistral AI": 268,
   "Moneyfarm": 19,
   "MongoDB": 424,
+  "NVIDIA": 200,
   "Palantir": 305,
   "Perplexity": 150,
   "Prima Assicurazioni": 91,
@@ -36,6 +38,6 @@
   "Scalapay": 11,
   "Shift Technology": 10,
   "Sia Partners": 529,
-  "SimplifyGitHubScraper": 1055,
+  "SimplifyGitHubScraper": 1046,
   "Stripe": 771
 }

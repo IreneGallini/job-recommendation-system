@@ -183,6 +183,7 @@ Ranked by recommendation score. Triage (applied / ineligible) and the full colle
 | 29 | Deloitte | Praktikant AI & Data Engineering (m/w/d) - Datenbankentwicklung/BI, Ingenieur | Munich, Germany | ❔ | 2026-11-25 | [Apply](https://www.adzuna.de/details/5978176925) |
 | 29 | Deloitte | Praktikant AI & Data Engineering (m/w/d) - Datenbankentwicklung/BI, Ingenieur | Stuttgart, Germany | ❔ | 2026-11-25 | [Apply](https://www.adzuna.de/details/5978176922) |
 | 29 | Deloitte | Praktikant AI & Data Engineering (m/w/d) - Datenbankentwicklung/BI, Ingenieur | Cologne, Germany | ❔ | 2026-11-25 | [Apply](https://www.adzuna.de/details/5978176920) |
+| 29 | NVIDIA | Software Engineering Intern | Munich, Germany | ❔ | 2026-11-25 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Munich/Software-Engineering-Intern_JR2029967) |
 | 28 | Silicon Laboratories | Software Engineering Internship, Stage Ingénieur | Rennes, France | ❔ | 2026-11-24 | [Apply](https://www.adzuna.fr/details/5977336521) |
 | 28 | ORTILAME | Stage data engineer F/H | Paris, France | ❔ | 2026-11-24 | [Apply](https://www.adzuna.fr/details/5977153543) |
 | 28 | Air France | STAGE DATA ENGINEER – Contrôle et Performance des Opérations H/F F/H | France | ❔ | 2026-11-24 | [Apply](https://www.adzuna.fr/details/5977337110) |
