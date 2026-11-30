@@ -99,6 +99,8 @@ Ranked by recommendation score. Triage (applied / ineligible) and the full colle
 | 39 | ⭐ Doctolib | Stage - Business Data Analyst (x/f/m) - janvier 2027 | Levallois-Perret, France | ❔ | 2026-11-28 | [Apply](https://www.adzuna.fr/details/5981961528) |
 | 39 | ⭐ Amazon | 2027 Software Dev Engineer Internship, AWS EC2 | Berlin, Germany | ❔ | 2026-11-26 | [Apply](https://www.amazon.jobs/en/jobs/10615428/2027-software-dev-engineer-internship-aws-ec2) |
 | 33 | ⭐ Amazon | Applied Scientist Intern - VLA and DATA, RIVR  | Zurich, Switzerland | ❔ | 2026-11-10 | [Apply](https://www.amazon.jobs/en/jobs/10600919/applied-scientist-intern-vla-and-data-rivr) |
+| 30 | Bosch | Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.) | Ovar, Portugal | ❔ | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164291879) |
+| 30 | Sia Partners | Final year internship - Data Scientist & AI Consultant | Paris, France | ❔ | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/Sia/744000164359760) |
 | 30 | Hilti | Internship – AI Solutions Developer (Business Intelligence Solutions) (m/f/x) | Switzerland | ❔ | 2026-11-29 | [Apply](https://www.adzuna.ch/details/5982279789) |
 | 30 | Decathlon Digital | Stage Data Scientist - Computer Vision & Retail (f/m/d) | France | ❔ | 2026-11-29 | [Apply](https://www.adzuna.fr/details/5982737863) |
 | 30 | Hitachi | STAGE – Ingénieur Data Scientist Agentic AI H/F | Vélizy-Villacoublay, France | ❔ | 2026-11-29 | [Apply](https://www.adzuna.fr/details/5982717885) |
