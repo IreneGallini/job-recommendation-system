@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T23:30+00:00",
+ "generated_at": "2026-11-30T05:04+00:00",
  "contacts": [
   {
    "id": "satispay-tech-recruiter-talent-acquisition",
@@ -120,7 +120,7 @@
      "role_match": false
     }
    ],
-   "open_postings_total": 139
+   "open_postings_total": 137
   },
   {
    "id": "accenture-campus-recruiting-italy",
@@ -276,14 +276,9 @@
      "role": "Stage : Data analysis & Performance Supply Chain Overseas",
      "link": "https://www.adzuna.fr/details/5971872939",
      "role_match": true
-    },
-    {
-     "role": "Stage : Ethics & Compliance Data & AI Analyst",
-     "link": "https://www.adzuna.fr/details/5966112424",
-     "role_match": false
     }
    ],
-   "open_postings_total": 2
+   "open_postings_total": 1
   }
  ]
 }
