@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T09:45+00:00",
+ "generated_at": "2026-12-03T14:06+00:00",
  "contacts": [
   {
    "id": "satispay-tech-recruiter-talent-acquisition",
@@ -125,7 +125,7 @@
      "role_match": false
     }
    ],
-   "open_postings_total": 139
+   "open_postings_total": 142
   },
   {
    "id": "accenture-campus-recruiting-italy",
@@ -276,14 +276,8 @@
    "careers_url": "https://www.stellantis.com/en/careers",
    "notes": "",
    "priority": "normal",
-   "open_postings": [
-    {
-     "role": "Stage : Data analysis & Performance Supply Chain Overseas",
-     "link": "https://www.adzuna.fr/details/5971872939",
-     "role_match": true
-    }
-   ],
-   "open_postings_total": 1
+   "open_postings": [],
+   "open_postings_total": 0
   }
  ]
 }
