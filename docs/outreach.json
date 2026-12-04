@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T14:06+00:00",
+ "generated_at": "2026-12-04T09:24+00:00",
  "contacts": [
   {
    "id": "satispay-tech-recruiter-talent-acquisition",
@@ -125,7 +125,7 @@
      "role_match": false
     }
    ],
-   "open_postings_total": 142
+   "open_postings_total": 140
   },
   {
    "id": "accenture-campus-recruiting-italy",
@@ -176,24 +176,8 @@
    "careers_url": "https://www.google.com/about/careers/applications/jobs/results/?location=Italy&target_level=INTERN_AND_APPRENTICE",
    "notes": "EMEA STEP / SWE intern applications usually open in autumn.",
    "priority": "high",
-   "open_postings": [
-    {
-     "role": "Software Engineering PhD Intern, 2027",
-     "link": "https://www.adzuna.ch/details/5850176241",
-     "role_match": true
-    },
-    {
-     "role": "Data Science PhD Intern, 2027",
-     "link": "https://www.adzuna.ch/details/5849979493",
-     "role_match": true
-    },
-    {
-     "role": "Data Science PhD Intern, 2027",
-     "link": "https://www.adzuna.ch/details/5848973616",
-     "role_match": true
-    }
-   ],
-   "open_postings_total": 3
+   "open_postings": [],
+   "open_postings_total": 0
   },
   {
    "id": "microsoft-university-recruiter-italy",
@@ -205,14 +189,8 @@
    "careers_url": "https://jobs.careers.microsoft.com/global/en/search?lc=Italy&exp=Students%20and%20graduates",
    "notes": "",
    "priority": "high",
-   "open_postings": [
-    {
-     "role": "Data Science - PhD Internship Opportunities",
-     "link": "https://www.adzuna.ch/details/5972362603",
-     "role_match": true
-    }
-   ],
-   "open_postings_total": 1
+   "open_postings": [],
+   "open_postings_total": 0
   },
   {
    "id": "apple-university-recruiter-emea",
