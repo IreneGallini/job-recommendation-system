@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T20:04+00:00",
+ "generated_at": "2026-12-05T05:10+00:00",
  "contacts": [
   {
    "id": "satispay-tech-recruiter-talent-acquisition",
@@ -125,7 +125,7 @@
      "role_match": false
     }
    ],
-   "open_postings_total": 140
+   "open_postings_total": 138
   },
   {
    "id": "accenture-campus-recruiting-italy",
@@ -163,8 +163,14 @@
    "careers_url": "https://jobs.sanofi.com/",
    "notes": "",
    "priority": "high",
-   "open_postings": [],
-   "open_postings_total": 0
+   "open_postings": [
+    {
+     "role": "stage 6 mois data ingénierie F/H",
+     "link": "https://www.adzuna.fr/details/5989634730",
+     "role_match": false
+    }
+   ],
+   "open_postings_total": 1
   },
   {
    "id": "google-university-recruiter-emea",
@@ -176,8 +182,19 @@
    "careers_url": "https://www.google.com/about/careers/applications/jobs/results/?location=Italy&target_level=INTERN_AND_APPRENTICE",
    "notes": "EMEA STEP / SWE intern applications usually open in autumn.",
    "priority": "high",
-   "open_postings": [],
-   "open_postings_total": 0
+   "open_postings": [
+    {
+     "role": "Software Engineering PhD Intern, 2027",
+     "link": "https://www.adzuna.ch/details/5850176241",
+     "role_match": true
+    },
+    {
+     "role": "Data Science PhD Intern, 2027",
+     "link": "https://www.adzuna.ch/details/5849979493",
+     "role_match": true
+    }
+   ],
+   "open_postings_total": 2
   },
   {
    "id": "microsoft-university-recruiter-italy",
@@ -189,8 +206,19 @@
    "careers_url": "https://jobs.careers.microsoft.com/global/en/search?lc=Italy&exp=Students%20and%20graduates",
    "notes": "",
    "priority": "high",
-   "open_postings": [],
-   "open_postings_total": 0
+   "open_postings": [
+    {
+     "role": "AI for Science Internship - AI for biomolecular modelling and simulation",
+     "link": "https://www.adzuna.de/details/5986551334",
+     "role_match": false
+    },
+    {
+     "role": "Data Science - PhD Internship Opportunities",
+     "link": "https://www.adzuna.ch/details/5972362603",
+     "role_match": true
+    }
+   ],
+   "open_postings_total": 2
   },
   {
    "id": "apple-university-recruiter-emea",
