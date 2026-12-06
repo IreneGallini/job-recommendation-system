@@ -11,8 +11,8 @@
   "BlockTech": 16,
   "Bosch": 5128,
   "Buddyfit": 3,
-  "Celonis": 234,
-  "Databricks": 846,
+  "Celonis": 237,
+  "Databricks": 845,
   "Datadog": 392,
   "Deliveroo": 192,
   "Devoteam": 988,
@@ -23,7 +23,7 @@
   "Gemmo": 0,
   "ION Group": 103,
   "Manex AI": 9,
-  "Mistral AI": 288,
+  "Mistral AI": 287,
   "Moneyfarm": 16,
   "MongoDB": 432,
   "Palantir": 302,
@@ -37,6 +37,6 @@
   "Scalapay": 10,
   "Shift Technology": 14,
   "Sia Partners": 526,
-  "SimplifyGitHubScraper": 1015,
+  "SimplifyGitHubScraper": 1011,
   "Stripe": 750
 }
