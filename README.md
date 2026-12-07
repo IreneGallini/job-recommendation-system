@@ -472,7 +472,7 @@ Ranked by recommendation score. Triage (applied / ineligible) and the full colle
 | -5 | Google | Data Science PhD Intern, 2027 | Zurich, Switzerland | ❔ | 2026-08-20 | [Apply](https://www.adzuna.ch/details/5849979493) |
 
 <details>
-<summary>Not a summer fit (86) — 5+ months or starts Sept–March</summary>
+<summary>Not a summer fit (87) — 5+ months or starts Sept–March</summary>
 
 | Score | Company | Role | Location | Summer | Posted | Apply |
 |---|---|---|---|---|---|---|
@@ -480,6 +480,7 @@ Ranked by recommendation score. Triage (applied / ineligible) and the full colle
 | 9 | ⭐ Sanofi | stage 5 mois data sciences statistiques | Vitry-sur-Seine, France | ❌ not summer (5 mo) | 2026-12-05 | [Apply](https://www.adzuna.fr/details/5991326884) |
 | 9 | ⭐ Sanofi Group | stage 5 mois data sciences statistiques | Vitry-le-François, France | ❌ not summer (5 mo) | 2026-12-05 | [Apply](https://www.adzuna.fr/land/ad/5990718635) |
 | 6 | ⭐ Mistral AI | Applied AI, Forward Deployed Machine Learning Engineer - (Internship) | Paris, France | ❌ not summer (6 mo) | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/mistral.ai/fcdb8407-20b9-4179-81b6-f2ca2c79a39b) |
+| 0 | Sia Partners | Stage de fin d'études - Cybersecurity Software Engineer | Paris, France | ❌ not summer (6 mo) | 2026-12-07 | [Apply](https://jobs.smartrecruiters.com/Sia/744000165800144) |
 | 0 | Stryker GmbH & Co.KG | Praktikum Data Analytics & Manufacturing Excellence (m/w/d) - 6 Monate Start Frühjahr 2027 | Germany | ❌ not summer (6 mo) | 2026-12-06 | [Apply](https://www.adzuna.de/land/ad/5992098846) |
 | 0 | ⭐ Amazon | Business Intelligence Intern Spain | Madrid, Spain | ❌ not summer (6 mo) | 2026-10-19 | [Apply](https://www.amazon.jobs/en/jobs/10582415/business-intelligence-intern-spain) |
 | -1 | Stage | Stage : Stage - Data analyst H/F - Rueil Malmaison (92) | Hauts-de-Seine, France | ❌ not summer (6 mo) | 2026-12-05 | [Apply](https://www.adzuna.fr/details/5990943455) |
