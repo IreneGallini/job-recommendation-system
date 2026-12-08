@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T17:51+00:00",
+ "generated_at": "2026-12-08T05:56+00:00",
  "contacts": [
   {
    "id": "satispay-tech-recruiter-talent-acquisition",
@@ -50,17 +50,12 @@
    "priority": "high",
    "open_postings": [
     {
-     "role": "Merchant Risk Intern ",
-     "link": "https://job-boards.eu.greenhouse.io/scalapaysrl/jobs/5024103101",
-     "role_match": false
-    },
-    {
      "role": "KYC/AML Analyst  - Intern (6 months)",
      "link": "https://job-boards.eu.greenhouse.io/scalapaysrl/jobs/4860934101",
      "role_match": false
     }
    ],
-   "open_postings_total": 2
+   "open_postings_total": 1
   },
   {
    "id": "moneyfarm-data-engineering-team-lead",
@@ -203,9 +198,14 @@
      "role": "Data Science PhD Intern, 2027",
      "link": "https://www.adzuna.ch/details/5849979493",
      "role_match": true
+    },
+    {
+     "role": "Data Science PhD Intern, 2027",
+     "link": "https://www.adzuna.ch/details/5848973616",
+     "role_match": true
     }
    ],
-   "open_postings_total": 2
+   "open_postings_total": 3
   },
   {
    "id": "microsoft-university-recruiter-italy",

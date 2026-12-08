@@ -39,7 +39,7 @@ Ranked by recommendation score. Triage (applied / ineligible) and the full colle
 
 | Score | Company | Role | Location | Summer | Posted | Apply |
 |---|---|---|---|---|---|---|
-| 67 | Generali Italia | Stage Junior Data Analyst | Milan, Italy | ❔ | 2026-11-27 | [Apply](https://www.adzuna.it/details/5980662714) |
+| 66 | Generali Italia | Stage Junior Data Analyst | Milan, Italy | ❔ | 2026-11-27 | [Apply](https://www.adzuna.it/details/5980662714) |
 | 63 | Cambielli spa | TIROCINIO DATA ENGINEER & BI DEVELOPER | Milan, Italy | ❔ | 2026-11-17 | [Apply](https://www.adzuna.it/details/5968588358) |
 | 60 | Leroy Merlin | Stage Product Data Analyst | Milan, Italy | ❔ | 2026-11-04 | [Apply](https://www.adzuna.it/details/5953149929) |
 | 45 | Sia Partners | Stage Consultant AI & Data Science | Milan, Italy | ❔ | 2026-10-29 | [Apply](https://jobs.smartrecruiters.com/Sia/744000158524709) |
@@ -55,10 +55,10 @@ Ranked by recommendation score. Triage (applied / ineligible) and the full colle
 
 | Score | Company | Role | Location | Summer | Posted | Apply |
 |---|---|---|---|---|---|---|
-| 50 | Adecco Italia | Stage Data Analyst - Area Manutenzione | Castiglione delle Stiviere, Italy | ❔ | 2026-12-06 | [Apply](https://www.adzuna.it/details/5992273795) |
+| 49 | Adecco Italia | Stage Data Analyst - Area Manutenzione | Castiglione delle Stiviere, Italy | ❔ | 2026-12-06 | [Apply](https://www.adzuna.it/details/5992273795) |
 | 49 | ABB | Internship - Full Stack Software Developer | Genoa, Italy | ❔ | 2026-12-05 | [Apply](https://www.adzuna.it/details/5991374427) |
 | 48 | Baker Hughes | Intern - Generative AI - 2027 (M/F/D) | Italy | ❔ | 2026-12-02 | [Apply](https://www.adzuna.it/details/5986546735) |
-| 46 | Hippocrates Holding | Stage Supply Chain & Logistics Data Analyst | Livraga, Italy | ❔ | 2026-11-24 | [Apply](https://www.adzuna.it/details/5976992538) |
+| 45 | Hippocrates Holding | Stage Supply Chain & Logistics Data Analyst | Livraga, Italy | ❔ | 2026-11-24 | [Apply](https://www.adzuna.it/details/5976992538) |
 | 45 | Intesa Sanpaolo | Data Engineering - Stage extra curriculare | Bergamo, Italy | ❔ | 2026-11-23 | [Apply](https://www.adzuna.it/details/5976056272) |
 | 44 | Samsic HR Italia | STAGE SVILUPPATORE FULL STACK (M/F/X) | Inzago, Italy | ❔ | 2026-11-19 | [Apply](https://www.adzuna.it/details/5971008609) |
 | 43 | Avanade | Front-end Developer Intern – Sitecore & AI Academy | Italy | ❔ | 2026-11-17 | [Apply](https://www.adzuna.it/details/5969273046) |
@@ -90,22 +90,42 @@ Ranked by recommendation score. Triage (applied / ineligible) and the full colle
 | 34 | Stage | Stage : Stage - Data Scientist - Ai-Driven Drug Discovery H/F | Gif-sur-Yvette, France | ❔ | 2026-12-05 | [Apply](https://www.adzuna.fr/details/5990945103) |
 | 34 | Stage | Stage : Stage - Data Scientist - Interpretable Deep Learning For Drug Discovery H/F | Gif-sur-Yvette, France | ❔ | 2026-12-05 | [Apply](https://www.adzuna.fr/details/5990944995) |
 | 31 | ⭐ Amazon | Applied Scientist Intern - VLA and DATA, RIVR  | Zurich, Switzerland | ❔ | 2026-11-10 | [Apply](https://www.amazon.jobs/en/jobs/10600919/applied-scientist-intern-vla-and-data-rivr) |
+| 30 | Carrefour | Global Data Analyst (F/H) - en Stage | Massy, France | ❔ | 2026-12-08 | [Apply](https://www.adzuna.fr/details/5994072788) |
+| 30 | EDF | Stage Ingénieur Mécanique et Data Science F/H | Lyon, France | ❔ | 2026-12-08 | [Apply](https://www.adzuna.fr/details/5994093079) |
+| 30 | Amundi | Stage - Data Scientist H/F | France | ❔ | 2026-12-08 | [Apply](https://www.adzuna.fr/details/5994055116) |
 | 30 | UBS | 2027 Internship - GWM Data Science - Zürich | Zurich, Switzerland | ❔ | 2026-12-07 | [Apply](https://www.adzuna.ch/details/5992798531) |
-| 30 | Carrefour | Data Analyst (F/H) - en stage | Evry, France | ❔ | 2026-12-06 | [Apply](https://www.adzuna.fr/details/5991925303) |
-| 30 | EY Deutschland | Praktikant Data Science im Bereich prüfungsnahe Beratung / Quants (Financial Services) (w/m/d) | Eschborn, Germany | ❔ | 2026-12-06 | [Apply](https://www.adzuna.de/land/ad/5991853507) |
-| 30 | Enza Zaden | Stage en Data Science | Allonnes, France | ❔ | 2026-12-06 | [Apply](https://www.adzuna.fr/details/5992553397) |
-| 30 | Groupama | Stage : Stage Data Scientist – Modélisation des Risques Climatiques H/F | Paris, France | ❔ | 2026-12-06 | [Apply](https://www.adzuna.fr/details/5992231317) |
-| 30 | CDISCOUNT | STAGE - DATA ANALYST F/H | Gironde, France | ❔ | 2026-12-06 | [Apply](https://www.adzuna.fr/details/5992216461) |
-| 30 | CDISCOUNT | STAGE - DATA ENGINEER F/H | Gironde, France | ❔ | 2026-12-06 | [Apply](https://www.adzuna.fr/details/5992083223) |
-| 30 | Liebherr-Hausgeräte Ochsenhausen GmbH | Praktikum im Bereich Digital Analytics & Business Intelligence | Germany | ❔ | 2026-12-06 | [Apply](https://www.adzuna.de/land/ad/5992135680) |
-| 30 | EY Deutschland | Praktikant Data Science im Bereich prüfungsnahe Beratung / Quants (Financial Services) (w/m/d) | Germany | ❔ | 2026-12-06 | [Apply](https://www.adzuna.de/land/ad/5992672417) |
-| 30 | EY Deutschland | Praktikant Data Science im Bereich prüfungsnahe Beratung / Quants (Financial Services) (w/m/d) | Germany | ❔ | 2026-12-06 | [Apply](https://www.adzuna.de/land/ad/5992144367) |
-| 30 | Unternehmensberatg., Wirtschaftsprüfg., Recht Karriere | Praktikant Data Science im Bereich prüfungsnahe Beratung / Quants (Financial Services) (w/m/d) | Germany | ❔ | 2026-12-06 | [Apply](https://www.adzuna.de/land/ad/5992654103) |
-| 30 | EY Deutschland | Praktikant Data Science im Bereich prüfungsnahe Beratung / Quants (Financial Services) (w/m/d) | Eschborn, Germany | ❔ | 2026-12-06 | [Apply](https://www.adzuna.de/land/ad/5992031467) |
+| 30 | Stage | Stage : Stage - Ingénieur Data Scientist - Optimisation Énergétique des Navires H/F | Montoir-de-Bretagne, France | ❔ | 2026-12-07 | [Apply](https://www.adzuna.fr/details/5993222396) |
+| 30 | Stage | Stage : Stage - Data Analyst Business Intelligence H/F | Annemasse, France | ❔ | 2026-12-07 | [Apply](https://www.adzuna.fr/details/5993222402) |
+| 30 | CDISCOUNT | STAGE - DATA ANALYST F/H | Gironde, France | ❔ | 2026-12-07 | [Apply](https://www.adzuna.fr/details/5993216945) |
+| 30 | Thales | STAGE - Data Analyst / Développeur SQL - F/H | Châtellerault, France | ❔ | 2026-12-07 | [Apply](https://www.adzuna.fr/land/ad/5993102602) |
+| 30 | Thales | STAGE – Data Analyst & transformation digitale – F/H | Moirans-en-Montagne, France | ❔ | 2026-12-07 | [Apply](https://www.adzuna.fr/land/ad/5993101672) |
+| 30 | Thales | STAGE - Data Engineer Power BI – H/F | Vélizy-Villacoublay, France | ❔ | 2026-12-07 | [Apply](https://www.adzuna.fr/land/ad/5993099366) |
+| 30 | Monoprix | Stage Data analyst Opérations F/H | Clichy, France | ❔ | 2026-12-07 | [Apply](https://www.adzuna.fr/land/ad/5993093337) |
+| 30 | CDISCOUNT | STAGE - DATA ENGINEER F/H | Gironde, France | ❔ | 2026-12-07 | [Apply](https://www.adzuna.fr/details/5993033183) |
+| 30 | Daimler Buses GmbH | Praktikum (w/m/d) im Bereich Data Analytics im Qualitätsmanagement bei Daimler Buses | Mannheim, Germany | ❔ | 2026-12-07 | [Apply](https://www.adzuna.de/land/ad/5993620367) |
+| 30 | Daimler Buses GmbH | Praktikum (w/m/d) im Bereich Data Analytics im Qualitätsmanagement bei Daimler Buses | Mannheim, Germany | ❔ | 2026-12-07 | [Apply](https://www.adzuna.de/land/ad/5993588511) |
+| 30 | BASF | Praktikum Management Consulting - Data Science/Data Analytics (m/w/d) - Consulting, Business Analysis, Ingenieur | Ludwigshafen am Rhein, Germany | ❔ | 2026-12-07 | [Apply](https://www.adzuna.de/details/5993195068) |
+| 30 | EY Deutschland | Praktikant Data Science im Bereich prüfungsnahe Beratung / Quants (Financial Services) (w/m/d) | Eschborn, Germany | ❔ | 2026-12-07 | [Apply](https://www.adzuna.de/details/5993380870) |
+| 30 | EY Deutschland | Praktikant Data Science im Bereich prüfungsnahe Beratung / Quants (Financial Services) (w/m/d) | Eschborn, Germany | ❔ | 2026-12-07 | [Apply](https://www.adzuna.de/land/ad/5993214116) |
+| 30 | Bp Energía España Sau | Prácticas Remotas en Data Analytics Agrícola | Alcobendas, Spain | ❔ | 2026-12-07 | [Apply](https://www.adzuna.es/details/5993321113) |
+| 30 | Bp Energía España Sau | Prácticas: Ingeniería, Economía, Data Analytics En Madrid - €1.100 Al Mes - Sin Experiencia | Alcobendas, Spain | ❔ | 2026-12-07 | [Apply](https://www.adzuna.es/details/5993315794) |
 | 30 | ⭐ Amazon | 2027 Software Dev Engineer Intern - Netherlands | Amsterdam, Netherlands | ❔ | 2026-10-05 | [Apply](https://www.amazon.jobs/en/jobs/10568017/2027-software-dev-engineer-intern-netherlands) |
 | 30 | ⭐ Amazon | 2027 Software Dev Engineer Intern - Spain | Madrid, Spain | ❔ | 2026-09-22 | [Apply](https://www.amazon.jobs/en/jobs/10555855/2027-software-dev-engineer-intern-spain) |
 | 30 | ⭐ Amazon | 2027 Software Dev Engineer Intern - Germany | Berlin, Germany | ❔ | 2026-09-21 | [Apply](https://www.amazon.jobs/en/jobs/10554701/2027-software-dev-engineer-intern-germany) |
 | 30 | ⭐ Amazon | 2027 Software Dev Engineer Intern | Dublin, Ireland | ❔ (3 mo) | 2026-05-13 | [Apply](https://www.amazon.jobs/en/jobs/10418355/2027-software-dev-engineer-intern) |
+| 29 | Carrefour | Data Analyst (F/H) - en stage | Evry, France | ❔ | 2026-12-06 | [Apply](https://www.adzuna.fr/details/5991925303) |
+| 29 | EY Deutschland | Praktikant Data Science im Bereich prüfungsnahe Beratung / Quants (Financial Services) (w/m/d) | Eschborn, Germany | ❔ | 2026-12-06 | [Apply](https://www.adzuna.de/land/ad/5991853507) |
+| 29 | Enza Zaden | Stage en Data Science | Allonnes, France | ❔ | 2026-12-06 | [Apply](https://www.adzuna.fr/details/5992553397) |
+| 29 | Groupama | Stage : Stage Data Scientist – Modélisation des Risques Climatiques H/F | Paris, France | ❔ | 2026-12-06 | [Apply](https://www.adzuna.fr/details/5992231317) |
+| 29 | CDISCOUNT | STAGE - DATA ANALYST F/H | Gironde, France | ❔ | 2026-12-06 | [Apply](https://www.adzuna.fr/details/5992216461) |
+| 29 | CDISCOUNT | STAGE - DATA ENGINEER F/H | Gironde, France | ❔ | 2026-12-06 | [Apply](https://www.adzuna.fr/details/5992083223) |
+| 29 | Liebherr-Hausgeräte Ochsenhausen GmbH | Praktikum im Bereich Digital Analytics & Business Intelligence | Germany | ❔ | 2026-12-06 | [Apply](https://www.adzuna.de/land/ad/5992135680) |
+| 29 | EY Deutschland | Praktikant Data Science im Bereich prüfungsnahe Beratung / Quants (Financial Services) (w/m/d) | Germany | ❔ | 2026-12-06 | [Apply](https://www.adzuna.de/land/ad/5992672417) |
+| 29 | EY Deutschland | Praktikant Data Science im Bereich prüfungsnahe Beratung / Quants (Financial Services) (w/m/d) | Germany | ❔ | 2026-12-06 | [Apply](https://www.adzuna.de/land/ad/5992144367) |
+| 29 | Unternehmensberatg., Wirtschaftsprüfg., Recht Karriere | Praktikant Data Science im Bereich prüfungsnahe Beratung / Quants (Financial Services) (w/m/d) | Germany | ❔ | 2026-12-06 | [Apply](https://www.adzuna.de/land/ad/5992654103) |
+| 29 | EY Deutschland | Praktikant Data Science im Bereich prüfungsnahe Beratung / Quants (Financial Services) (w/m/d) | Eschborn, Germany | ❔ | 2026-12-06 | [Apply](https://www.adzuna.de/land/ad/5992031467) |
+| 29 | Liebherr-Hausgeräte Ochsenhausen GmbH | Praktikum im Bereich Digital Analytics & Business Intelligence | Germany | ❔ | 2026-12-06 | [Apply](https://www.adzuna.de/details/5992135680) |
+| 29 | Unternehmensberatg., Wirtschaftsprüfg., Recht Karriere | Praktikant Data Science im Bereich prüfungsnahe Beratung / Quants (Financial Services) (w/m/d) | Germany | ❔ | 2026-12-06 | [Apply](https://www.adzuna.de/details/5992654103) |
 | 29 | Forums Talents Handicap | Stage - Data Engineer - Services Financiers - Ile-de-France | Paris, France | ❔ | 2026-12-05 | [Apply](https://www.adzuna.fr/details/5990355097) |
 | 29 | Mercedes-Benz AG | Praktikant*in Softwareentwicklung zur CAD-basierten Fahrzeugabsicherung | Sindelfingen, Germany | ❔ | 2026-12-05 | [Apply](https://www.adzuna.de/land/ad/5990375602) |
 | 29 | Lombard Odier | Internship – Software Engineer - Application Monitoring & Observability | Genf, Switzerland | ❔ | 2026-12-05 | [Apply](https://www.adzuna.ch/details/5991149231) |
@@ -172,6 +192,8 @@ Ranked by recommendation score. Triage (applied / ineligible) and the full colle
 | 29 | Stage | Stage : Stage - Data Engineer H/F | Villebon-sur-Yvette, France | ❔ | 2026-12-05 | [Apply](https://www.adzuna.fr/details/5990942310) |
 | 29 | Sopra-Steria | Stage : Stage - Data Engineer - Services Financiers - Ile-de-France | Paris, France | ❔ | 2026-12-05 | [Apply](https://www.adzuna.fr/details/5990941302) |
 | 29 | Isover | Stage - Data Science & Industrie 4.0 : optimiser la performance des procédés industriels (F/H) | La Défense, France | ❔ | 2026-12-05 | [Apply](https://www.adzuna.fr/details/5990692980) |
+| 29 | Mercedes-Benz AG | Praktikant in Ui Navigation Data Scientist Für Kundendaten | Germany | ❔ | 2026-12-05 | [Apply](https://www.adzuna.de/details/5990771395) |
+| 29 | EY Deutschland | Praktikant Data Science im Bereich prüfungsnahe Beratung / Quants (Financial Services) (w/m/d) | Germany | ❔ | 2026-12-05 | [Apply](https://www.adzuna.de/details/5990835761) |
 | 29 | TEAM Y | Stage de fin d'études - Développeur front-end F/H | Talmont-Saint-Hilaire, France | ❔ | 2026-12-04 | [Apply](https://www.adzuna.fr/details/5989231996) |
 | 29 | TEAM Y | Stage de fin d'études - Développeur back-end F/H | Talmont-Saint-Hilaire, France | ❔ | 2026-12-04 | [Apply](https://www.adzuna.fr/details/5989231739) |
 | 29 | Pennylane SAS | Software Engineering Internship (CI, AI Security & Engineering Factory) | Paris, France | ❔ | 2026-12-04 | [Apply](https://www.adzuna.fr/details/5989810664) |
@@ -195,27 +217,29 @@ Ranked by recommendation score. Triage (applied / ineligible) and the full colle
 | 29 | EY Deutschland | Praktikant Data Science im Bereich prüfungsnahe Beratung / Quants (Financial Services) (w/m/d) | Eschborn, Germany | ❔ | 2026-12-04 | [Apply](https://www.adzuna.de/land/ad/5990014642) |
 | 29 | Code for Good | Internship – Data Science | Waalre, Netherlands | ❔ | 2026-12-04 | [Apply](https://www.adzuna.nl/details/5989839788) |
 | 29 | TechTalk GmbH | Praktikant:in Softwareentwicklung & Agentic Engineering (m/w/d) | Innere Stadt, Austria | ❔ | 2026-12-04 | [Apply](https://www.adzuna.at/details/5989886272) |
-| 29 | Valeo | Stage AI Engineer - Agents IA & LLM (H/F) | France | ❔ | 2026-12-03 | [Apply](https://www.adzuna.fr/details/5988299170) |
-| 29 | IPPON Technologies | Stage Data Engineer / IA (H/F) – Lille F/H | Lille, France | ❔ (2 mo) | 2026-12-03 | [Apply](https://www.adzuna.fr/details/5988055309) |
-| 29 | IPPON Technologies | Stage Software Engineer (H/F) – Lille F/H | Lille, France | ❔ (2 mo) | 2026-12-03 | [Apply](https://www.adzuna.fr/details/5988037615) |
-| 29 | Carrefour | Data Scientist (F/H) en stage | Massy, France | ❔ | 2026-12-03 | [Apply](https://www.adzuna.fr/details/5987226473) |
-| 29 | Groupama | Stage Data Scientist – Modélisation des Risques Climatiques H/F | Paris, France | ❔ | 2026-12-03 | [Apply](https://www.adzuna.fr/details/5988305071) |
-| 29 | THALES | STAGE - Ingénieur Data Analytics et déploiement - F/H | Gennevilliers, France | ❔ | 2026-12-03 | [Apply](https://www.adzuna.fr/details/5988265239) |
-| 29 | Amundi | Stage Data Science H/F | France | ❔ | 2026-12-03 | [Apply](https://www.adzuna.fr/details/5988264062) |
-| 29 | THALES | Stage – Technicien – Data Analyst et Amélioration Continue – (H/F) | Cannes, France | ❔ | 2026-12-03 | [Apply](https://www.adzuna.fr/details/5988263430) |
-| 29 | Universal Music | Stage - Assistant.E Data Analyst - F/H | France | ❔ | 2026-12-03 | [Apply](https://www.adzuna.fr/details/5988259719) |
-| 29 | SAFRAN | Stage : STAGE - Stratégie Bas Carbone Data Analyst (Scope 3 & Power BI) F/H | France | ❔ | 2026-12-03 | [Apply](https://www.adzuna.fr/details/5987634553) |
-| 29 | Isover | Stage - Data Science & Industrie 4.0 : optimiser la performance des procédés industriels | La Défense, France | ❔ | 2026-12-03 | [Apply](https://www.adzuna.fr/details/5987429577) |
-| 29 | THALES SA | Stage - data analyst / développeur sql - f/h (Stage) | Châtellerault-Nord, France | ❔ | 2026-12-03 | [Apply](https://www.adzuna.fr/land/ad/5987176576) |
-| 29 | Numberly | Stage / Alternance - Data Engineer | France | ❔ | 2026-12-03 | [Apply](https://www.adzuna.fr/details/5987029421) |
-| 29 | Air France | Stagiaire Data Science, IA & Automatisation – Contrôle de Gestion Customer Service | France | ❔ | 2026-12-03 | [Apply](https://www.adzuna.fr/details/5988275377) |
-| 29 | Lidl Stiftung & Co. KG | Praktikum Controlling International - Business Intelligence - Neckarsulm | Neckarsulm, Germany | ❔ | 2026-12-03 | [Apply](https://www.adzuna.de/details/5987451399) |
-| 29 | The BIG Jobsite | Praktikum Data Analytics & Digitalisierung | Germany | ❔ | 2026-12-03 | [Apply](https://www.adzuna.de/land/ad/5988487039) |
-| 29 | Lidl Dienstleistung GmbH & Co. KG | Praktikum Data Science | Neckarsulm, Germany | ❔ | 2026-12-03 | [Apply](https://www.adzuna.de/details/5987939112) |
-| 29 | Evolve | Talento Joven En Data Science: Prácticas Híbridas  Mentoring | Tarragona, Spain | ❔ | 2026-12-03 | [Apply](https://www.adzuna.es/details/5987724465) |
-| 29 | ASML | Artificial Intelligence \| Computer Science internship: ai-driven software quality | Netherlands | ❔ | 2026-12-03 | [Apply](https://www.adzuna.nl/details/5988332179) |
-| 29 | ASML | Computer Science \| Software Engineering internship: test impact analysis | Netherlands | ❔ | 2026-12-03 | [Apply](https://www.adzuna.nl/details/5988328226) |
-| 29 | TomTom | Software & Data Engineer Internship | Netherlands | ❔ | 2026-12-03 | [Apply](https://www.adzuna.nl/details/5988320677) |
+| 29 | Mercedes-Benz Tech Innovation | Praktikant Software Engineering - AI Defect Analysis (m/w/d/x) | Ulm, Germany | ❔ | 2026-12-04 | [Apply](https://www.adzuna.de/land/ad/5990007555) |
+| 29 | TechTalk GmbH | Praktikant:in Softwareentwicklung & Agentic Engineering (m/w/d) | Austria | ❔ | 2026-12-04 | [Apply](https://www.adzuna.at/land/ad/5989831628) |
+| 28 | Valeo | Stage AI Engineer - Agents IA & LLM (H/F) | France | ❔ | 2026-12-03 | [Apply](https://www.adzuna.fr/details/5988299170) |
+| 28 | IPPON Technologies | Stage Data Engineer / IA (H/F) – Lille F/H | Lille, France | ❔ (2 mo) | 2026-12-03 | [Apply](https://www.adzuna.fr/details/5988055309) |
+| 28 | IPPON Technologies | Stage Software Engineer (H/F) – Lille F/H | Lille, France | ❔ (2 mo) | 2026-12-03 | [Apply](https://www.adzuna.fr/details/5988037615) |
+| 28 | Carrefour | Data Scientist (F/H) en stage | Massy, France | ❔ | 2026-12-03 | [Apply](https://www.adzuna.fr/details/5987226473) |
+| 28 | Groupama | Stage Data Scientist – Modélisation des Risques Climatiques H/F | Paris, France | ❔ | 2026-12-03 | [Apply](https://www.adzuna.fr/details/5988305071) |
+| 28 | THALES | STAGE - Ingénieur Data Analytics et déploiement - F/H | Gennevilliers, France | ❔ | 2026-12-03 | [Apply](https://www.adzuna.fr/details/5988265239) |
+| 28 | Amundi | Stage Data Science H/F | France | ❔ | 2026-12-03 | [Apply](https://www.adzuna.fr/details/5988264062) |
+| 28 | THALES | Stage – Technicien – Data Analyst et Amélioration Continue – (H/F) | Cannes, France | ❔ | 2026-12-03 | [Apply](https://www.adzuna.fr/details/5988263430) |
+| 28 | Universal Music | Stage - Assistant.E Data Analyst - F/H | France | ❔ | 2026-12-03 | [Apply](https://www.adzuna.fr/details/5988259719) |
+| 28 | SAFRAN | Stage : STAGE - Stratégie Bas Carbone Data Analyst (Scope 3 & Power BI) F/H | France | ❔ | 2026-12-03 | [Apply](https://www.adzuna.fr/details/5987634553) |
+| 28 | Isover | Stage - Data Science & Industrie 4.0 : optimiser la performance des procédés industriels | La Défense, France | ❔ | 2026-12-03 | [Apply](https://www.adzuna.fr/details/5987429577) |
+| 28 | THALES SA | Stage - data analyst / développeur sql - f/h (Stage) | Châtellerault-Nord, France | ❔ | 2026-12-03 | [Apply](https://www.adzuna.fr/land/ad/5987176576) |
+| 28 | Numberly | Stage / Alternance - Data Engineer | France | ❔ | 2026-12-03 | [Apply](https://www.adzuna.fr/details/5987029421) |
+| 28 | Air France | Stagiaire Data Science, IA & Automatisation – Contrôle de Gestion Customer Service | France | ❔ | 2026-12-03 | [Apply](https://www.adzuna.fr/details/5988275377) |
+| 28 | Lidl Stiftung & Co. KG | Praktikum Controlling International - Business Intelligence - Neckarsulm | Neckarsulm, Germany | ❔ | 2026-12-03 | [Apply](https://www.adzuna.de/details/5987451399) |
+| 28 | The BIG Jobsite | Praktikum Data Analytics & Digitalisierung | Germany | ❔ | 2026-12-03 | [Apply](https://www.adzuna.de/land/ad/5988487039) |
+| 28 | Lidl Dienstleistung GmbH & Co. KG | Praktikum Data Science | Neckarsulm, Germany | ❔ | 2026-12-03 | [Apply](https://www.adzuna.de/details/5987939112) |
+| 28 | Evolve | Talento Joven En Data Science: Prácticas Híbridas  Mentoring | Tarragona, Spain | ❔ | 2026-12-03 | [Apply](https://www.adzuna.es/details/5987724465) |
+| 28 | ASML | Artificial Intelligence \| Computer Science internship: ai-driven software quality | Netherlands | ❔ | 2026-12-03 | [Apply](https://www.adzuna.nl/details/5988332179) |
+| 28 | ASML | Computer Science \| Software Engineering internship: test impact analysis | Netherlands | ❔ | 2026-12-03 | [Apply](https://www.adzuna.nl/details/5988328226) |
+| 28 | TomTom | Software & Data Engineer Internship | Netherlands | ❔ | 2026-12-03 | [Apply](https://www.adzuna.nl/details/5988320677) |
 | 28 | Pretto | Operations & Data analyst - stage H/F | Paris, France | ❔ | 2026-12-02 | [Apply](https://www.adzuna.fr/details/5986483454) |
 | 28 | SAFENAI | Stage Ingénieur R&D Data Science F/H | Paris, France | ❔ | 2026-12-02 | [Apply](https://www.adzuna.fr/details/5986302242) |
 | 28 | IPPON Technologies | Stage Data Engineer / IA (H/F) – Lille | Nord, France | ❔ | 2026-12-02 | [Apply](https://www.adzuna.fr/details/5986176357) |
@@ -262,10 +286,11 @@ Ranked by recommendation score. Triage (applied / ineligible) and the full colle
 | 28 | Altice France | Stagiaire Data analyst - Développeur(h/f) | Paris, France | ❔ | 2026-12-01 | [Apply](https://www.adzuna.fr/details/5983874683) |
 | 28 | Altice France | Stagiaire (h/f) - Data Analyst | Bron, France | ❔ | 2026-12-01 | [Apply](https://www.adzuna.fr/details/5983873881) |
 | 28 | Mercedes-Benz AG | Praktikant*in UI Navigation Data Scientist für Kundendaten | Sindelfingen, Germany | ❔ | 2026-12-01 | [Apply](https://www.adzuna.de/land/ad/5985342289) |
-| 28 | Bosch | Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.) | Ovar, Portugal | ❔ | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164291879) |
-| 28 | Sia Partners | Final year internship - Data Scientist & AI Consultant | Paris, France | ❔ | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/Sia/744000164359760) |
-| 28 | BASF | Praktikum Management Consulting - Data Science/Data Analytics (m/w/d) - Consulting, Business Analysis, Ingenieur | Ludwigshafen am Rhein, Germany | ❔ | 2026-11-30 | [Apply](https://www.adzuna.de/details/5983265494) |
-| 28 | Ag | Discover I 2027-2028 Trainer Programme Operations & Data Analytics (Internship) | Madrid, Spain | ❔ | 2026-11-30 | [Apply](https://www.adzuna.es/details/5983289077) |
+| 28 | Altice France | Stagiaire (h/f) - Data Analyst | Paris, France | ❔ | 2026-12-01 | [Apply](https://www.adzuna.fr/details/5983874677) |
+| 27 | Bosch | Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.) | Ovar, Portugal | ❔ | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164291879) |
+| 27 | Sia Partners | Final year internship - Data Scientist & AI Consultant | Paris, France | ❔ | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/Sia/744000164359760) |
+| 27 | BASF | Praktikum Management Consulting - Data Science/Data Analytics (m/w/d) - Consulting, Business Analysis, Ingenieur | Ludwigshafen am Rhein, Germany | ❔ | 2026-11-30 | [Apply](https://www.adzuna.de/details/5983265494) |
+| 27 | Ag | Discover I 2027-2028 Trainer Programme Operations & Data Analytics (Internship) | Madrid, Spain | ❔ | 2026-11-30 | [Apply](https://www.adzuna.es/details/5983289077) |
 | 27 | Decathlon Digital | Stage Data Scientist - Computer Vision & Retail (f/m/d) | France | ❔ | 2026-11-29 | [Apply](https://www.adzuna.fr/details/5982737863) |
 | 27 | Hitachi | STAGE – Ingénieur Data Scientist Agentic AI H/F | Vélizy-Villacoublay, France | ❔ | 2026-11-29 | [Apply](https://www.adzuna.fr/details/5982717885) |
 | 27 | Decathlon Digital | Stage Data Scientist / AI Engineer - GenAI & Retail (f/m/d) | France | ❔ | 2026-11-29 | [Apply](https://www.adzuna.fr/details/5982738034) |
@@ -286,16 +311,16 @@ Ranked by recommendation score. Triage (applied / ineligible) and the full colle
 | 27 | Forums Talents Handicap | Data Scientist IA - Stage | Cesson-Sévigné, France | ❔ | 2026-11-28 | [Apply](https://www.adzuna.fr/details/5981249352) |
 | 27 | BASSETTI | Stage - Ingénieur Data Science - IA Générative (H/F) | Isère, France | ❔ | 2026-11-28 | [Apply](https://www.adzuna.fr/details/5981472610) |
 | 27 | SEVA | Stage de fin d'études : Ingénieur Data Scientist (H/F) | Chalon-sur-Saône, France | ❔ | 2026-11-28 | [Apply](https://www.adzuna.fr/details/5981439004) |
-| 27 | Sia Partners | Final year internship - Marketing Data Scientist | Paris, France | ❔ | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/Sia/744000164039714) |
-| 27 | Air Liquide | STAGE - DATA ANALYST H/F | Saint-Just-Saint-Rambert, France | ❔ | 2026-11-27 | [Apply](https://www.adzuna.fr/details/5981111200) |
-| 27 | Air France | Stage Data Engineer - Modernisation De Pipeline Data SQL Sur Gcp (Dataform) F/H | France | ❔ | 2026-11-27 | [Apply](https://www.adzuna.fr/details/5980917788) |
-| 27 | SAFRAN | Stage : Stage - Data Analyst & Pricing MRO international F/H | France | ❔ | 2026-11-27 | [Apply](https://www.adzuna.fr/details/5980580564) |
-| 27 | TotalEnergies | Stage : STAGE - Climate data analyst for wind energy application H/F | Villebon-sur-Yvette, France | ❔ | 2026-11-27 | [Apply](https://www.adzuna.fr/details/5980579008) |
-| 27 | ABB | Internship mobile robotics software development | Germany | ❔ | 2026-11-27 | [Apply](https://www.adzuna.de/details/5980917412) |
-| 27 | Daimler Buses GmbH | Praktikum (w/m/d) im Bereich Data Analytics im Qualitätsmanagement bei Daimler Buses | Gartenstadt, Germany | ❔ | 2026-11-27 | [Apply](https://www.adzuna.de/details/5980306558) |
-| 27 | ASML | Artificial Intelligence \| Computer Science internship: AI-Driven Cloud Cost Intelligence | Netherlands | ❔ | 2026-11-27 | [Apply](https://www.adzuna.nl/details/5980960577) |
-| 27 | The Royal Oaks Knights | Sports Data Analyst - Athletic Performance (Prácticas) - The Royal Oaks Knights | Alcobendas, Spain | ❔ | 2026-11-27 | [Apply](https://www.adzuna.es/details/5980335956) |
-| 27 | Safran | Stage - Data Analyst & Pricing MRO international F/H | Plaisir, France | ❔ | 2026-11-27 | [Apply](https://www.adzuna.fr/land/ad/5980456428) |
+| 26 | Sia Partners | Final year internship - Marketing Data Scientist | Paris, France | ❔ | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/Sia/744000164039714) |
+| 26 | Air Liquide | STAGE - DATA ANALYST H/F | Saint-Just-Saint-Rambert, France | ❔ | 2026-11-27 | [Apply](https://www.adzuna.fr/details/5981111200) |
+| 26 | Air France | Stage Data Engineer - Modernisation De Pipeline Data SQL Sur Gcp (Dataform) F/H | France | ❔ | 2026-11-27 | [Apply](https://www.adzuna.fr/details/5980917788) |
+| 26 | SAFRAN | Stage : Stage - Data Analyst & Pricing MRO international F/H | France | ❔ | 2026-11-27 | [Apply](https://www.adzuna.fr/details/5980580564) |
+| 26 | TotalEnergies | Stage : STAGE - Climate data analyst for wind energy application H/F | Villebon-sur-Yvette, France | ❔ | 2026-11-27 | [Apply](https://www.adzuna.fr/details/5980579008) |
+| 26 | ABB | Internship mobile robotics software development | Germany | ❔ | 2026-11-27 | [Apply](https://www.adzuna.de/details/5980917412) |
+| 26 | Daimler Buses GmbH | Praktikum (w/m/d) im Bereich Data Analytics im Qualitätsmanagement bei Daimler Buses | Gartenstadt, Germany | ❔ | 2026-11-27 | [Apply](https://www.adzuna.de/details/5980306558) |
+| 26 | ASML | Artificial Intelligence \| Computer Science internship: AI-Driven Cloud Cost Intelligence | Netherlands | ❔ | 2026-11-27 | [Apply](https://www.adzuna.nl/details/5980960577) |
+| 26 | The Royal Oaks Knights | Sports Data Analyst - Athletic Performance (Prácticas) - The Royal Oaks Knights | Alcobendas, Spain | ❔ | 2026-11-27 | [Apply](https://www.adzuna.es/details/5980335956) |
+| 26 | Safran | Stage - Data Analyst & Pricing MRO international F/H | Plaisir, France | ❔ | 2026-11-27 | [Apply](https://www.adzuna.fr/land/ad/5980456428) |
 | 26 | CEA | Stage - Ingénieur en machine learning / métrologie H/F | Grenoble, France | ❔ | 2026-11-26 | [Apply](https://www.adzuna.fr/details/5979882253) |
 | 26 | Theodo | Software Engineer Fullstack - Stage Lyon - Theodo | Lyon, France | ❔ | 2026-11-26 | [Apply](https://www.adzuna.fr/details/5979856731) |
 | 26 | Forums Talents Handicap | Stage de fin d’étude – Ingénieur(e) IA/ML – Exploration et prototypage de solutions de Machine Learning | Hauts-de-Seine, France | ❔ | 2026-11-26 | [Apply](https://www.adzuna.fr/details/5978992023) |
@@ -311,14 +336,14 @@ Ranked by recommendation score. Triage (applied / ineligible) and the full colle
 | 26 | Airbus | Praktikum "AI Softwareentwicklung" (d/m/w) | Stuttgart, Germany | ❔ | 2026-11-25 | [Apply](https://www.adzuna.de/details/5978649884) |
 | 26 | Daimler Truck | Praktikum (w/m/d) im Bereich Data Analytics im Qualitätsmanagement bei Daimler Buses | Mannheim, Germany | ❔ | 2026-11-25 | [Apply](https://www.adzuna.de/details/5978678915) |
 | 26 | EY Deutschland | Praktikant Data Science im Bereich prüfungsnahe Beratung / Quants (Financial Services) (w/m/d) | Eschborn, Germany | ❔ | 2026-11-25 | [Apply](https://www.adzuna.de/details/5977861489) |
-| 26 | Silicon Laboratories | Software Engineering Internship, Stage Ingénieur | Rennes, France | ❔ | 2026-11-24 | [Apply](https://www.adzuna.fr/details/5977336521) |
-| 26 | FLEXOO als Arbeitgeber | Praktikant Research & Software Development (m/w/d) | Bergheim, Germany | ❔ | 2026-11-24 | [Apply](https://www.adzuna.de/details/5977418224) |
-| 26 | IndieKidz GmbH | Unpaid Internship- AI-Stable diffusion & Generative AI Image generation | Pankow, Germany | ❔ | 2026-11-24 | [Apply](https://www.adzuna.de/details/5977570832) |
+| 25 | Silicon Laboratories | Software Engineering Internship, Stage Ingénieur | Rennes, France | ❔ | 2026-11-24 | [Apply](https://www.adzuna.fr/details/5977336521) |
+| 25 | FLEXOO als Arbeitgeber | Praktikant Research & Software Development (m/w/d) | Bergheim, Germany | ❔ | 2026-11-24 | [Apply](https://www.adzuna.de/details/5977418224) |
+| 25 | IndieKidz GmbH | Unpaid Internship- AI-Stable diffusion & Generative AI Image generation | Pankow, Germany | ❔ | 2026-11-24 | [Apply](https://www.adzuna.de/details/5977570832) |
 | 25 | Liebherr-Aerospace Lindenberg GmbH | Praktikum im Bereich Data Analytics für Predictive Maintenance | Lindenberg im Allgäu, Germany | ❔ | 2026-11-23 | [Apply](https://www.adzuna.de/details/5976402437) |
 | 25 | SachsenEnergiebau | Praktikant*in Softwareentwicklung | Dresden, Germany | ❔ | 2026-11-22 | [Apply](https://www.adzuna.de/details/5975248568) |
-| 25 | Eneco | Internship Data Scientist - HR Health & Wellbeing | Rotterdam, Netherlands | ❔ | 2026-11-21 | [Apply](https://www.adzuna.nl/details/5974046449) |
-| 25 | Boehringer Ingelheim España | Programa de Prácticas - Data Science | Sant Cugat del Vallès, Spain | ❔ | 2026-11-21 | [Apply](https://www.adzuna.es/details/5974309421) |
-| 25 | Amsterdam Music Harbour | Internship Data Analytics | Noord west, Netherlands | ❔ | 2026-11-21 | [Apply](https://www.adzuna.nl/details/5973686708) |
+| 24 | Eneco | Internship Data Scientist - HR Health & Wellbeing | Rotterdam, Netherlands | ❔ | 2026-11-21 | [Apply](https://www.adzuna.nl/details/5974046449) |
+| 24 | Boehringer Ingelheim España | Programa de Prácticas - Data Science | Sant Cugat del Vallès, Spain | ❔ | 2026-11-21 | [Apply](https://www.adzuna.es/details/5974309421) |
+| 24 | Amsterdam Music Harbour | Internship Data Analytics | Noord west, Netherlands | ❔ | 2026-11-21 | [Apply](https://www.adzuna.nl/details/5973686708) |
 | 24 | Carrefour | DATA ANALYST - Stagiaire | Massy, France | ❔ | 2026-11-20 | [Apply](https://www.adzuna.fr/details/5972369957) |
 | 24 | Carrefour France | Stagiaire Data Analyst (F/H) | Massy, France | ❔ | 2026-11-20 | [Apply](https://www.adzuna.fr/details/5972870282) |
 | 24 | Jabil | Praktikant / Werkstudent im Bereich Produktion – Data Analytics & Automatisierung (m/w/d) | Germany | ❔ | 2026-11-20 | [Apply](https://www.adzuna.de/details/5973116106) |
@@ -330,36 +355,37 @@ Ranked by recommendation score. Triage (applied / ineligible) and the full colle
 | 24 | Avanade Spainu Company | Avanade Campus: Prácticas en Data Analytics con tecnologías Microsoft - Marzo 2026 | Málaga, Spain | ❔ | 2026-11-20 | [Apply](https://www.adzuna.es/details/5972376989) |
 | 24 | Enpal | Venture Development \| AI Engineering - Internship | Germany | ❔ | 2026-11-19 | [Apply](https://www.adzuna.de/details/5971979659) |
 | 24 | Mercedes-Benz AG | Praktikant*in Software Engineering: Analyse- & KI-Tools | Sindelfingen, Germany | ❔ | 2026-11-19 | [Apply](https://www.adzuna.de/land/ad/5971451506) |
-| 24 | Ekimetrics | Stage 2027 - IA/ML Engineer 50% R&D 50% Produit - Statistiques Bayésiennes | Paris, France | ❔ | 2026-11-18 | [Apply](https://jobs.lever.co/ekimetrics/a728950b-e131-442f-98d2-7a527dd1b82b) |
-| 24 | BRL Risk Consulting & Co. KG | Praktikum Data Science & Engineering im Risk Advisory (m/w/d) | Neustadt, Germany | ❔ | 2026-11-18 | [Apply](https://www.adzuna.de/details/5970579216) |
-| 24 | Mercedes-Benz AG | Praktikant*in Customer Data & Data Analytics für automatisierte Fahrfunktionen | Böblingen, Germany | ❔ | 2026-11-18 | [Apply](https://www.adzuna.de/land/ad/5969903512) |
-| 24 | Mercedes-Benz AG | Praktikant*in Customer Data & Data Analytics für automatisierte Fahrfunktionen | Böblingen, Germany | ❔ | 2026-11-18 | [Apply](https://www.adzuna.de/land/ad/5970089028) |
+| 23 | Ekimetrics | Stage 2027 - IA/ML Engineer 50% R&D 50% Produit - Statistiques Bayésiennes | Paris, France | ❔ | 2026-11-18 | [Apply](https://jobs.lever.co/ekimetrics/a728950b-e131-442f-98d2-7a527dd1b82b) |
+| 23 | BRL Risk Consulting & Co. KG | Praktikum Data Science & Engineering im Risk Advisory (m/w/d) | Neustadt, Germany | ❔ | 2026-11-18 | [Apply](https://www.adzuna.de/details/5970579216) |
+| 23 | Mercedes-Benz AG | Praktikant*in Customer Data & Data Analytics für automatisierte Fahrfunktionen | Böblingen, Germany | ❔ | 2026-11-18 | [Apply](https://www.adzuna.de/land/ad/5969903512) |
+| 23 | Mercedes-Benz AG | Praktikant*in Customer Data & Data Analytics für automatisierte Fahrfunktionen | Böblingen, Germany | ❔ | 2026-11-18 | [Apply](https://www.adzuna.de/land/ad/5970089028) |
 | 23 | Aether | Machine Learning Engineer (Internship) | Paris, France | ❔ | 2026-11-16 | [Apply](https://www.adzuna.fr/details/5967980916) |
 | 23 | Thermo Fisher Scientific | Internship: GenAI-Assisted Software Modernization | Netherlands | ❔ | 2026-11-16 | [Apply](https://www.adzuna.nl/details/5968002712) |
-| 23 | Astrafy | Internship - Data Engineer | Madrid, Spain | ❔ | 2026-11-15 | [Apply](https://www.adzuna.es/details/5966775244) |
-| 23 | Boston Scientific | Internship assignment (students only)- Data Analysis Intern CETS | Kerkrade, Netherlands | ❔ | 2026-11-15 | [Apply](https://www.adzuna.nl/details/5966613266) |
-| 23 | Astrafy SA | Internship - Data Engineer | Madrid, Spain | ❔ | 2026-11-15 | [Apply](https://www.adzuna.es/details/5966791570) |
-| 23 | Scalefree International GmbH | Praktikum (m/f/d) - Data & AI Engineering | Döhren, Germany | ❔ | 2026-11-15 | [Apply](https://www.adzuna.de/details/5966341888) |
+| 22 | Astrafy | Internship - Data Engineer | Madrid, Spain | ❔ | 2026-11-15 | [Apply](https://www.adzuna.es/details/5966775244) |
+| 22 | Boston Scientific | Internship assignment (students only)- Data Analysis Intern CETS | Kerkrade, Netherlands | ❔ | 2026-11-15 | [Apply](https://www.adzuna.nl/details/5966613266) |
+| 22 | Astrafy SA | Internship - Data Engineer | Madrid, Spain | ❔ | 2026-11-15 | [Apply](https://www.adzuna.es/details/5966791570) |
+| 22 | Scalefree International GmbH | Praktikum (m/f/d) - Data & AI Engineering | Döhren, Germany | ❔ | 2026-11-15 | [Apply](https://www.adzuna.de/details/5966341888) |
 | 22 | Scalefree International GmbH | Praktikum (m/f/d) - Data & AI Engineering - In 3 Minuten erfolgreich bewerben | Germany | ❔ | 2026-11-14 | [Apply](https://www.adzuna.de/land/ad/5966200930) |
 | 22 | Christian Dior Couture | Praktikum / Werkstudententätigkeit (m/w/d) – Finance Data Analytics & Industrial Controlling | Pforzheim, Germany | ❔ | 2026-11-13 | [Apply](https://www.adzuna.de/details/5964497895) |
-| 22 | SAFRAN | Stage : Stagiaire Data Analyst & Gouvernance Data F/H | Rue, France | ❔ | 2026-11-12 | [Apply](https://www.adzuna.fr/details/5962899285) |
-| 22 | Webfleet Solutions | Internship - Embedded Software Engineer | Leipzig, Germany | ❔ | 2026-11-12 | [Apply](https://www.adzuna.de/details/5963476666) |
-| 22 | Johnson and Johnson | Internship - Integrated Data Analytics and Reporting | Antwerpen, Belgium | ❔ | 2026-11-12 | [Apply](https://www.adzuna.be/details/5963126114) |
-| 22 | Grupo Planeta | Prácticas de Data Analyst | Barcelona, Spain | ❔ | 2026-11-12 | [Apply](https://www.adzuna.es/details/5962871024) |
+| 21 | SAFRAN | Stage : Stagiaire Data Analyst & Gouvernance Data F/H | Rue, France | ❔ | 2026-11-12 | [Apply](https://www.adzuna.fr/details/5962899285) |
+| 21 | Webfleet Solutions | Internship - Embedded Software Engineer | Leipzig, Germany | ❔ | 2026-11-12 | [Apply](https://www.adzuna.de/details/5963476666) |
+| 21 | Johnson and Johnson | Internship - Integrated Data Analytics and Reporting | Antwerpen, Belgium | ❔ | 2026-11-12 | [Apply](https://www.adzuna.be/details/5963126114) |
+| 21 | Grupo Planeta | Prácticas de Data Analyst | Barcelona, Spain | ❔ | 2026-11-12 | [Apply](https://www.adzuna.es/details/5962871024) |
 | 21 | COLAS SA | Stagiaire Data Analyst H/F | Vélizy-Villacoublay, France | ❔ | 2026-11-11 | [Apply](https://www.adzuna.fr/details/5961228668) |
 | 21 | COLAS | Stagiaire Data Analyst H/F | Vélizy-Villacoublay, France | ❔ | 2026-11-11 | [Apply](https://www.adzuna.fr/details/5961234679) |
+| 21 | Grupo Planeta | Prácticas de Data Analyst | L'Hospitalet de Llobregat, Spain | ❔ | 2026-11-11 | [Apply](https://www.adzuna.es/land/ad/5961812306) |
 | 21 | Johnson & Johnson | Internship - Integrated Data Analytics and Reporting | Belgium | ❔ | 2026-11-11 | [Apply](https://www.adzuna.be/details/5961862620) |
 | 21 | J&J Family of Companies | Internship - Integrated Data Analytics and Reporting | Beerse, Belgium | ❔ | 2026-11-11 | [Apply](https://www.adzuna.be/details/5961239534) |
 | 21 | Grupo Planeta | Prácticas de Data Analyst | L'Hospitalet de Llobregat, Spain | ❔ | 2026-11-11 | [Apply](https://www.adzuna.es/details/5961812306) |
 | 21 | greenteg AG | Data Science Internship - Wearables & Sensor Data (m/w/d) 80-100% | Rümlang, Switzerland | ❔ | 2026-11-10 | [Apply](https://www.adzuna.ch/details/5960631927) |
 | 21 | Amundi | Stagiaire - Data Science & IA H/F | France | ❔ | 2026-11-10 | [Apply](https://www.adzuna.fr/details/5959807541) |
 | 21 | Carrefour France | Stagiaire Data Analyst (F/H) | Massy, France | ❔ | 2026-11-10 | [Apply](https://www.adzuna.fr/details/5960306112) |
-| 21 | Richemont | Stagiaire HR Data Analyst | Paris, France | ❔ | 2026-11-09 | [Apply](https://www.adzuna.fr/details/5958779552) |
-| 21 | Match Group | Data Science Internship | Gent, Belgium | ❔ | 2026-11-09 | [Apply](https://www.adzuna.be/details/5959175273) |
-| 21 | BRL Risk Consulting GmbH & Co. KG | Praktikant Data Science / Data Engineering im Bereich Risk Advisory Services | Neustadt, Germany | ❔ | 2026-11-09 | [Apply](https://www.adzuna.de/details/5958730468) |
-| 21 | BRL Risk Consulting GmbH & Co. KG | Praktikant Data Science / Data Engineering im Bereich Risk Advisory Services | Altendorf, Germany | ❔ | 2026-11-09 | [Apply](https://www.adzuna.de/details/5958730470) |
-| 21 | BRL Risk Consulting GmbH & Co. KG | Praktikant Data Science / Data Engineering im Bereich Risk Advisory Services | Altstadt-Lehel, Germany | ❔ | 2026-11-09 | [Apply](https://www.adzuna.de/details/5958730469) |
-| 21 | BRL Risk Consulting GmbH & Co. KG | Praktikant Data Science / Data Engineering im Bereich Risk Advisory Services | Mitte, Germany | ❔ | 2026-11-09 | [Apply](https://www.adzuna.de/details/5958730467) |
+| 20 | Richemont | Stagiaire HR Data Analyst | Paris, France | ❔ | 2026-11-09 | [Apply](https://www.adzuna.fr/details/5958779552) |
+| 20 | Match Group | Data Science Internship | Gent, Belgium | ❔ | 2026-11-09 | [Apply](https://www.adzuna.be/details/5959175273) |
+| 20 | BRL Risk Consulting GmbH & Co. KG | Praktikant Data Science / Data Engineering im Bereich Risk Advisory Services | Neustadt, Germany | ❔ | 2026-11-09 | [Apply](https://www.adzuna.de/details/5958730468) |
+| 20 | BRL Risk Consulting GmbH & Co. KG | Praktikant Data Science / Data Engineering im Bereich Risk Advisory Services | Altendorf, Germany | ❔ | 2026-11-09 | [Apply](https://www.adzuna.de/details/5958730470) |
+| 20 | BRL Risk Consulting GmbH & Co. KG | Praktikant Data Science / Data Engineering im Bereich Risk Advisory Services | Altstadt-Lehel, Germany | ❔ | 2026-11-09 | [Apply](https://www.adzuna.de/details/5958730469) |
+| 20 | BRL Risk Consulting GmbH & Co. KG | Praktikant Data Science / Data Engineering im Bereich Risk Advisory Services | Mitte, Germany | ❔ | 2026-11-09 | [Apply](https://www.adzuna.de/details/5958730467) |
 | 20 | Richemont | Stagiaire HR Data Analyst | France | ❔ | 2026-11-08 | [Apply](https://www.adzuna.fr/details/5958334442) |
 | 20 | SFR | Stagiaire ( e) Data Analyst | Paris, France | ❔ | 2026-11-08 | [Apply](https://www.adzuna.fr/details/5958187912) |
 | 20 | Match Group | Data Science Internship | Belgium | ❔ | 2026-11-08 | [Apply](https://www.adzuna.be/details/5958314213) |
@@ -415,11 +441,10 @@ Ranked by recommendation score. Triage (applied / ineligible) and the full colle
 | 20 | Simon-Kucher | Praktikum Associate Consultant Data Science (m/w/d) | Mitte, Germany | ❔ (2.3 mo) | 2026-09-08 | [Apply](https://www.adzuna.de/details/5875725147) |
 | 20 | Simon-Kucher | Praktikum Data Engineer im Bereich Advanced Analytics (m/w/d) | Mitte, Germany | ❔ (2.3 mo) | 2026-09-08 | [Apply](https://www.adzuna.de/details/5875712734) |
 | 20 | Ask Nestor | Stage / Job étudiant — Développeur Front-End (React & TypeScript) | Elsene, Belgium | ❔ | 2026-09-08 | [Apply](https://www.adzuna.be/details/5875055927) |
-| 20 | Bosch | Praktikum Softwareentwicklung und Datenanalyse | Ansbach, Germany | ❔ (4.6 mo) | 2026-09-07 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000147895909) |
 | 20 | Bosch | Praktikum Elektrotechnik, hardwarenahe Softwareentwicklung auf embedded Systems | Ansbach, Germany | ❔ (4.6 mo) | 2026-09-07 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000147892629) |
 | 20 | 4am Robotics | (Pflicht-)Praktikum Softwareentwicklung Mobile Robotics | Plattling, Germany | ❔ | 2026-09-03 | [Apply](https://www.adzuna.de/details/5869349122) |
 | 20 | Marquardt GmbH | Praktikant (m/w/d) im Bereich Innovations - KI & Machine Learning auf Embedded Systems | Rietheim-Weilheim, Germany | ❔ | 2026-09-02 | [Apply](https://www.adzuna.de/details/5867247764) |
-| 20 | Deloitte | Praktikant AI & Data Engineering (m/w/d) | Frankfurt, Germany | ❔ | 2026-09-01 | [Apply](https://www.adzuna.de/details/5864338041) |
+| 20 | Deloitte | Praktikant AI & Data Engineering (m/w/d) | Düsseldorf, Germany | ❔ | 2026-09-01 | [Apply](https://www.adzuna.de/details/5864338041) |
 | 20 | Drägerwerk AG & Co. KGaA | Praktikum Künstliche Intelligenz / Data Science Medizintechnik | Lübeck, Germany | ❔ | 2026-08-26 | [Apply](https://www.adzuna.de/details/5856675348) |
 | 20 | Assystem | Développeur Full Stack - Stage - H/F | Le Petit-Quevilly, France | ❔ | 2026-08-25 | [Apply](https://jobs.smartrecruiters.com/Assystem/744000145535819) |
 | 20 | Bürkert | Praktikant (m/w/d) Softwareentwicklung - Feature-Entwicklung | Ingelfingen, Germany | ❔ | 2026-08-20 | [Apply](https://www.adzuna.de/details/5849826496) |
@@ -462,27 +487,30 @@ Ranked by recommendation score. Triage (applied / ineligible) and the full colle
 | 14 | Lombard Odier | Software Engineer Internship – Global Markets Services AI Project | Genf, Switzerland | ❔ | 2026-12-05 | [Apply](https://www.adzuna.ch/details/5991149225) |
 | 14 | Lombard Odier | Internship – Software Engineer - Competency Graph Administration Platform Modernization | Genf, Switzerland | ❔ | 2026-12-05 | [Apply](https://www.adzuna.ch/details/5991149224) |
 | 14 | Lombard Odier | Software Engineer Intern - Cash Management Tool Redevelopment | Genf, Switzerland | ❔ | 2026-12-05 | [Apply](https://www.adzuna.ch/details/5991149236) |
-| 14 | Lombard Odier | Data Analyst Intern | Genf, Switzerland | ❔ | 2026-12-03 | [Apply](https://www.adzuna.ch/details/5988012488) |
+| 13 | Lombard Odier | Data Analyst Intern | Genf, Switzerland | ❔ | 2026-12-03 | [Apply](https://www.adzuna.ch/details/5988012488) |
 | 5 | ⭐ Amazon | 2027 Applied Scientist Internship – PhD, Amazon University Talent Acquisition | Berlin, Germany | ❔ (3 mo) | 2026-10-09 | [Apply](https://www.amazon.jobs/en/jobs/10574996/2027-applied-scientist-internship-phd-amazon-university-talent-acquisition) |
 | 5 | ⭐ Amazon | 2027 Applied Scientist Internship – PhD, Amazon University Talent Acquisition | Madrid, Spain | ❔ (3 mo) | 2026-10-02 | [Apply](https://www.amazon.jobs/en/jobs/10567744/2027-applied-scientist-internship-phd-amazon-university-talent-acquisition) |
-| 0 | Job-Room | Data Science - PhD Internship Opportunities | Zurich, Switzerland | ❔ | 2026-11-21 | [Apply](https://www.adzuna.ch/details/5974386408) |
+| -1 | Job-Room | Data Science - PhD Internship Opportunities | Zurich, Switzerland | ❔ | 2026-11-21 | [Apply](https://www.adzuna.ch/details/5974386408) |
 | -1 | Microsoft | Data Science - PhD Internship Opportunities | Switzerland | ❔ | 2026-11-20 | [Apply](https://www.adzuna.ch/details/5972362603) |
 | -4 | RIVR Technologies AG | Applied Scientist Intern - VLA and DATA, RIVR | Zurich, Switzerland | ❔ | 2026-11-11 | [Apply](https://www.adzuna.ch/details/5961446487) |
 | -5 | Google | Software Engineering PhD Intern, 2027 | Switzerland | ❔ | 2026-08-21 | [Apply](https://www.adzuna.ch/details/5850176241) |
 | -5 | Google | Data Science PhD Intern, 2027 | Zurich, Switzerland | ❔ | 2026-08-20 | [Apply](https://www.adzuna.ch/details/5849979493) |
+| -5 | Google | Data Science PhD Intern, 2027 | Switzerland | ❔ | 2026-08-20 | [Apply](https://www.adzuna.ch/details/5848973616) |
 
 <details>
-<summary>Not a summer fit (87) — 5+ months or starts Sept–March</summary>
+<summary>Not a summer fit (89) — 5+ months or starts Sept–March</summary>
 
 | Score | Company | Role | Location | Summer | Posted | Apply |
 |---|---|---|---|---|---|---|
 | 40 | ⭐ Amazon | Business Intelligence Intern Italy | Milan, Italy | ❌ not summer (6 mo) | 2026-10-15 | [Apply](https://www.amazon.jobs/en/jobs/10579728/business-intelligence-intern-italy) |
 | 9 | ⭐ Sanofi | stage 5 mois data sciences statistiques | Vitry-sur-Seine, France | ❌ not summer (5 mo) | 2026-12-05 | [Apply](https://www.adzuna.fr/details/5991326884) |
 | 9 | ⭐ Sanofi Group | stage 5 mois data sciences statistiques | Vitry-le-François, France | ❌ not summer (5 mo) | 2026-12-05 | [Apply](https://www.adzuna.fr/land/ad/5990718635) |
-| 6 | ⭐ Mistral AI | Applied AI, Forward Deployed Machine Learning Engineer - (Internship) | Paris, France | ❌ not summer (6 mo) | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/mistral.ai/fcdb8407-20b9-4179-81b6-f2ca2c79a39b) |
+| 5 | ⭐ Mistral AI | Applied AI, Forward Deployed Machine Learning Engineer - (Internship) | Paris, France | ❌ not summer (6 mo) | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/mistral.ai/fcdb8407-20b9-4179-81b6-f2ca2c79a39b) |
 | 0 | Sia Partners | Stage de fin d'études - Cybersecurity Software Engineer | Paris, France | ❌ not summer (6 mo) | 2026-12-07 | [Apply](https://jobs.smartrecruiters.com/Sia/744000165800144) |
-| 0 | Stryker GmbH & Co.KG | Praktikum Data Analytics & Manufacturing Excellence (m/w/d) - 6 Monate Start Frühjahr 2027 | Germany | ❌ not summer (6 mo) | 2026-12-06 | [Apply](https://www.adzuna.de/land/ad/5992098846) |
+| 0 | Stage | Stage : Stagiaire Data Analyst H/F | Montaigu, France | ❌ not summer (6 mo) | 2026-12-07 | [Apply](https://www.adzuna.fr/details/5993222295) |
 | 0 | ⭐ Amazon | Business Intelligence Intern Spain | Madrid, Spain | ❌ not summer (6 mo) | 2026-10-19 | [Apply](https://www.amazon.jobs/en/jobs/10582415/business-intelligence-intern-spain) |
+| -1 | Stryker GmbH & Co.KG | Praktikum Data Analytics & Manufacturing Excellence (m/w/d) - 6 Monate Start Frühjahr 2027 | Germany | ❌ not summer (6 mo) | 2026-12-06 | [Apply](https://www.adzuna.de/land/ad/5992098846) |
+| -1 | Stryker GmbH & Co.KG | Praktikum Data Analytics & Manufacturing Excellence (m/w/d) - 6 Monate Start Frühjahr 2027 | Germany | ❌ not summer (6 mo) | 2026-12-06 | [Apply](https://www.adzuna.de/details/5992098846) |
 | -1 | Stage | Stage : Stage - Data analyst H/F - Rueil Malmaison (92) | Hauts-de-Seine, France | ❌ not summer (6 mo) | 2026-12-05 | [Apply](https://www.adzuna.fr/details/5990943455) |
 | -1 | Ferrero MSC GmbH & Co. KG | Praktikant Marktforschung - Business Intelligence & Analytics (w/m/d) | Germany | ❌ not summer | 2026-12-05 | [Apply](https://www.adzuna.de/land/ad/5990872480) |
 | -1 | FERRERO MSC GmbH & Co. KG | Praktikant Marktforschung - Business Intelligence & Analytics (w/m/d) | Germany | ❌ not summer | 2026-12-05 | [Apply](https://www.adzuna.de/land/ad/5990780125) |
@@ -490,6 +518,8 @@ Ranked by recommendation score. Triage (applied / ineligible) and the full colle
 | -1 | Stage | Stage : Stage Data Engineering (f/h/x) - 6 mois (Stage) | Lisses, France | ❌ not summer (6 mo) | 2026-12-05 | [Apply](https://www.adzuna.fr/details/5990945215) |
 | -1 | Stage | Stage : Stage - Ingénieur·e Cybersécurité - Data Science H/F | Vélizy-Villacoublay, France | ❌ not summer (6 mo) | 2026-12-05 | [Apply](https://www.adzuna.fr/details/5990944602) |
 | -1 | Bouygues | Stage : Stage 6 mois Data Analyst F/H (33) | Gironde, France | ❌ not summer (6 mo) | 2026-12-05 | [Apply](https://www.adzuna.fr/details/5990940187) |
+| -1 | Ferrero MSC GmbH & Co. KG | Praktikant Marktforschung - Business Intelligence & Analytics (w/m/d) | Germany | ❌ not summer | 2026-12-05 | [Apply](https://www.adzuna.de/details/5990872480) |
+| -1 | FERRERO MSC GmbH & Co. KG | Praktikant Marktforschung - Business Intelligence & Analytics (w/m/d) | Germany | ❌ not summer | 2026-12-05 | [Apply](https://www.adzuna.de/details/5990780125) |
 | -1 | Bosch | Mandatory Internship in Data Analysis in Purchasing Quality Management - Mobility Solutions | Stuttgart, Germany | ❌ not summer (6 mo) | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165165199) |
 | -1 | Bosch | Stagiaire Développeur Full Stack F/H | Vénissieux, France | ❌ not summer (6 mo) | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165257699) |
 | -1 | Bosch | Praktikum Softwareentwicklung im Projektmanagement-Umfeld | Reutlingen, Germany | ❌ not summer (6 mo) | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165218719) |
@@ -497,10 +527,10 @@ Ranked by recommendation score. Triage (applied / ineligible) and the full colle
 | -1 | SQORUS | STAGE DATA ANALYTICS – DATA ENGINEERING & IA H/F | France | ❌ not summer (6 mo) | 2026-12-04 | [Apply](https://www.adzuna.fr/details/5989199608) |
 | -1 | Stryker GmbH & Co.KG | Praktikum Data Analytics & Manufacturing Excellence (m/w/d) - 6 Monate Start Frühjahr 2027 | Germany | ❌ not summer (6 mo) | 2026-12-04 | [Apply](https://www.adzuna.de/land/ad/5989260863) |
 | -1 | Stryker GmbH & Co.KG | Praktikum Data Analytics & Manufacturing Excellence (m/w/d) - 6 Monate \| Start Frühjahr 2027 | Betzenhausen, Germany | ❌ not summer (6 mo) | 2026-12-04 | [Apply](https://www.adzuna.de/details/5989108494) |
-| -1 | Bosch | Werkstudent im Fertigungsbereich Backend für Automatisierung und Augmented Reality (w/m/div.) | Reutlingen, Germany | ❌ not summer (6 mo) | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165002919) |
-| -1 | Bosch | Mandatory Internship Data Analysis & Quality Management in Automotive | Stuttgart, Germany | ❌ not summer (6 mo) | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164981395) |
-| -1 | Stryker GmbH & Co.KG | Praktikum Data Analytics & Manufacturing Excellence (m/w/d) - 6 Monate \| Start Frühjahr 2027 | Germany | ❌ not summer (6 mo) | 2026-12-03 | [Apply](https://www.adzuna.de/land/ad/5987551707) |
-| -1 | TARGOBANK | Praktikum Marketing / Data Science (6 Monate) | Düsseldorf, Germany | ❌ not summer (6 mo) | 2026-12-03 | [Apply](https://www.adzuna.de/details/5987940010) |
+| -2 | Bosch | Werkstudent im Fertigungsbereich Backend für Automatisierung und Augmented Reality (w/m/div.) | Reutlingen, Germany | ❌ not summer (6 mo) | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165002919) |
+| -2 | Bosch | Mandatory Internship Data Analysis & Quality Management in Automotive | Stuttgart, Germany | ❌ not summer (6 mo) | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164981395) |
+| -2 | Stryker GmbH & Co.KG | Praktikum Data Analytics & Manufacturing Excellence (m/w/d) - 6 Monate \| Start Frühjahr 2027 | Germany | ❌ not summer (6 mo) | 2026-12-03 | [Apply](https://www.adzuna.de/land/ad/5987551707) |
+| -2 | TARGOBANK | Praktikum Marketing / Data Science (6 Monate) | Düsseldorf, Germany | ❌ not summer (6 mo) | 2026-12-03 | [Apply](https://www.adzuna.de/details/5987940010) |
 | -2 | Bosch | Praktikum UX/UI Design – Enterprise Applications & Generative AI | Stuttgart, Germany | ❌ not summer (6 mo) | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164767853) |
 | -2 | Job-Room | Data Analyst Intern at Operations Performance Management & Development (limited 6-8 months, 80-100%, all genders) | Oberembrach, Switzerland | ❌ not summer (6 mo) | 2026-12-02 | [Apply](https://www.adzuna.ch/details/5986585622) |
 | -2 | RATP | Stage fin d'étude - Ingénieur IA / ML engineer – 6 mois F/H (DSI/FAB) | France | ❌ not summer (6 mo) | 2026-12-02 | [Apply](https://www.adzuna.fr/details/5986480344) |
@@ -510,15 +540,14 @@ Ranked by recommendation score. Triage (applied / ineligible) and the full colle
 | -2 | Daimler Truck AG | Praktikum im S24H Data analytics & Reporting Umfeld ab Februar 2027 | Leinfelden-Echterdingen, Germany | ❌ not summer | 2026-12-02 | [Apply](https://www.adzuna.de/details/5985727939) |
 | -2 | Bosch | Praktikum im Bereich Software Engineering | Immenstadt im Allgäu, Germany | ❌ not summer (6 mo) | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164541161) |
 | -2 | Bosch | Praktikum Data Analysis & Software-Engineering UX | Stuttgart, Germany | ❌ not summer (6 mo) | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164541699) |
-| -2 | Bosch | Stagiaire Développeur Full Stack F/H | Vénissieux, France | ❌ not summer (6 mo) | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164511619) |
-| -2 | Orange SA | DSC - Stagiaire Data Analyst (94) F/H | Arcueil, France | ❌ not summer (6 mo) | 2026-11-30 | [Apply](https://www.adzuna.fr/details/5983003197) |
+| -3 | Orange SA | DSC - Stagiaire Data Analyst (94) F/H | Arcueil, France | ❌ not summer (6 mo) | 2026-11-30 | [Apply](https://www.adzuna.fr/details/5983003197) |
 | -3 | Domino RH | Full Stack Go / Next.js- Paris, Station F/ Stagiaire H/F | Paris, France | ❌ not summer (6 mo) | 2026-11-28 | [Apply](https://www.adzuna.fr/details/5981303290) |
 | -3 | Spie | Data analyste RH (stage) H/F | Cergy, France | ❌ not summer (6 mo) | 2026-11-28 | [Apply](https://www.adzuna.fr/details/5981292155) |
-| -3 | Bosch | Pflichtpraktikum Software Development für datenbasierte Anwendungen im industriellen Umfeld | Bühl, Germany | ❌ not summer (6 mo) | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164013921) |
-| -3 | Orange | Stage : Stage Data Scientist F/H – Certification d'utilisateurs du réseau mobile F/H | Territoire de Belfort, France | ❌ not summer (5 mo) | 2026-11-27 | [Apply](https://www.adzuna.fr/details/5980580367) |
-| -3 | Crédit Mutuel Arkéa | STAGE - Data Analyste Pilotage Financier H/F | Le-Relecq-Kerhuon, France | ❌ not summer (6 mo) | 2026-11-27 | [Apply](https://www.adzuna.fr/details/5980287137) |
-| -3 | Groupe BPCE | Stage : Stage - 6 mois - Data Analyst F/H - NIM | Paris, France | ❌ not summer (6 mo) | 2026-11-27 | [Apply](https://www.adzuna.fr/details/5980579874) |
-| -3 | INTESCIA GROUP | INTESCIA - DATA SCIENTIST (H/F) - Stage MASTER II (6 mois) | Sainte-Luce-sur-Loire, France | ❌ not summer (6 mo) | 2026-11-27 | [Apply](https://www.adzuna.fr/details/5980535075) |
+| -4 | Bosch | Pflichtpraktikum Software Development für datenbasierte Anwendungen im industriellen Umfeld | Bühl, Germany | ❌ not summer (6 mo) | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164013921) |
+| -4 | Orange | Stage : Stage Data Scientist F/H – Certification d'utilisateurs du réseau mobile F/H | Territoire de Belfort, France | ❌ not summer (5 mo) | 2026-11-27 | [Apply](https://www.adzuna.fr/details/5980580367) |
+| -4 | Crédit Mutuel Arkéa | STAGE - Data Analyste Pilotage Financier H/F | Le-Relecq-Kerhuon, France | ❌ not summer (6 mo) | 2026-11-27 | [Apply](https://www.adzuna.fr/details/5980287137) |
+| -4 | Groupe BPCE | Stage : Stage - 6 mois - Data Analyst F/H - NIM | Paris, France | ❌ not summer (6 mo) | 2026-11-27 | [Apply](https://www.adzuna.fr/details/5980579874) |
+| -4 | INTESCIA GROUP | INTESCIA - DATA SCIENTIST (H/F) - Stage MASTER II (6 mois) | Sainte-Luce-sur-Loire, France | ❌ not summer (6 mo) | 2026-11-27 | [Apply](https://www.adzuna.fr/details/5980535075) |
 | -4 | Bosch | Pflichtpraktikum im Bereich der Softwareentwicklung | Bietigheim-Bissingen, Germany | ❌ not summer (6 mo) | 2026-11-26 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163812109) |
 | -4 | Excelia | Prácticas Data Analyst | Pozuelo de Alarcón, Spain | ❌ not summer (6 mo) | 2026-11-26 | [Apply](https://www.adzuna.es/details/5979383232) |
 | -4 | Celonis | Intern Demo Experience & Applied AI | Madrid, Spain | ❌ not summer (5.5 mo) | 2026-11-26 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8208057003?gh_jid=8208057003) |
@@ -527,15 +556,14 @@ Ranked by recommendation score. Triage (applied / ineligible) and the full colle
 | -5 | Sia Partners | Stage de fin d'études - Cybersecurity Software Engineer | Paris, France | ❌ not summer (6 mo) | 2026-11-23 | [Apply](https://jobs.smartrecruiters.com/Sia/744000163281783) |
 | -6 | Bosch | Pflichtpraktikum Data Science im Qualitätsmanagement | Stuttgart, Germany | ❌ not summer (6 mo) | 2026-11-19 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000162486754) |
 | -6 | SFR | Stage : Stagiaire (h/f) - Data Analyst | Paris, France | ❌ not summer (5 mo) | 2026-11-19 | [Apply](https://www.adzuna.fr/details/5971472154) |
-| -6 | Bosch | Internship in Software Engineering | Tranås, Sweden | ❌ not summer (6 mo) | 2026-11-18 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000162282030) |
-| -6 | Bosch | Extracurricular Internship: AI Software Engineer (f/m/div.) | Aveiro, Portugal | ❌ not summer (12 mo) | 2026-11-18 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000162244270) |
-| -6 | SFR | Stage : Stagiaire (h/f) - Ingénieur Télécom Radio / Data Analyst | France | ❌ not summer (5 mo) | 2026-11-18 | [Apply](https://www.adzuna.fr/details/5970112092) |
-| -6 | SFR | Stage : Stagiaire Data analyst - Développeur(h/f) | Paris, France | ❌ not summer (5 mo) | 2026-11-18 | [Apply](https://www.adzuna.fr/details/5970112076) |
+| -7 | Bosch | Internship in Software Engineering | Tranås, Sweden | ❌ not summer (6 mo) | 2026-11-18 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000162282030) |
+| -7 | SFR | Stage : Stagiaire (h/f) - Ingénieur Télécom Radio / Data Analyst | France | ❌ not summer (5 mo) | 2026-11-18 | [Apply](https://www.adzuna.fr/details/5970112092) |
+| -7 | SFR | Stage : Stagiaire Data analyst - Développeur(h/f) | Paris, France | ❌ not summer (5 mo) | 2026-11-18 | [Apply](https://www.adzuna.fr/details/5970112076) |
 | -7 | Bosch | Werkstudent Data Analytics & Business Intelligence (w/m/div.) | Gunzenhausen, Germany | ❌ not summer (12 mo) | 2026-11-17 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000162039594) |
 | -7 | Bosch | Werkstudent Digitalisierung & Business Intelligence im Controlling (w/m/div.) | Lohr am Main, Germany | ❌ not summer (12 mo) | 2026-11-16 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161791391) |
 | -8 | Bosch | Werkstudent Data Engineering & Backend (w/m/div.)  | Wernau (Neckar), Germany | ❌ not summer (12 mo) | 2026-11-13 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161444639) |
 | -9 | Bosch | Pflichtpraktikum im Bereich Agile Softwareentwicklung, Automatisierung & KI | Abstatt, Germany | ❌ not summer (6 mo) | 2026-11-10 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000160859365) |
-| -9 | Bosch | Extracurricular Internship: Data Engineering - Cloud Platform (f/m/div.) | Aveiro, Portugal | ❌ not summer (12 mo) | 2026-11-09 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000160598089) |
+| -10 | Bosch | Extracurricular Internship: Data Engineering - Cloud Platform (f/m/div.) | Aveiro, Portugal | ❌ not summer (12 mo) | 2026-11-09 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000160598089) |
 | -10 | Bosch | Pflichtpraktikum im Bereich Full-Stack Developer | Stuttgart, Germany | ❌ not summer (6 mo) | 2026-11-05 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000159903541) |
 | -10 | Medizintechnik Karriere | Praktikum Data Analytics & Manufacturing Excellence (m/w/d) - 6 Monate \| Start Frühjahr 2027 | Germany | ❌ not summer (6 mo) | 2026-11-05 | [Apply](https://www.adzuna.de/land/ad/5954533803) |
 | -10 | Allianz | Stage : Stagiaire Data Analyst | Saint-Ouen-l'Aumône, France | ❌ not summer (6 mo) | 2026-10-29 | [Apply](https://www.adzuna.fr/details/5945383102) |
