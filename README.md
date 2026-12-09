@@ -85,6 +85,7 @@ Ranked by recommendation score. Triage (applied / ineligible) and the full colle
 | 36 | ⭐ Amazon | 2027 Software Dev Engineer Internship, AWS EC2 | Berlin, Germany | ❔ | 2026-11-26 | [Apply](https://www.amazon.jobs/en/jobs/10615428/2027-software-dev-engineer-internship-aws-ec2) |
 | 34 | Stage | Stage : Stage - Data Scientist - Ai-Driven Drug Discovery H/F | Gif-sur-Yvette, France | ❔ | 2026-12-05 | [Apply](https://www.adzuna.fr/details/5990945103) |
 | 34 | Stage | Stage : Stage - Data Scientist - Interpretable Deep Learning For Drug Discovery H/F | Gif-sur-Yvette, France | ❔ | 2026-12-05 | [Apply](https://www.adzuna.fr/details/5990944995) |
+| 30 | Sia Partners | Final year internship - Data Scientist & AI Consultant | Paris, France | ❔ | 2026-12-09 | [Apply](https://jobs.smartrecruiters.com/Sia/744000166272439) |
 | 30 | Carrefour | Global Data Analyst (F/H) - en Stage | Massy, France | ❔ | 2026-12-08 | [Apply](https://www.adzuna.fr/details/5994072788) |
 | 30 | EDF | Stage Ingénieur Mécanique et Data Science F/H | Lyon, France | ❔ | 2026-12-08 | [Apply](https://www.adzuna.fr/details/5994093079) |
 | 30 | Amundi | Stage - Data Scientist H/F | France | ❔ | 2026-12-08 | [Apply](https://www.adzuna.fr/details/5994055116) |
@@ -465,7 +466,7 @@ Ranked by recommendation score. Triage (applied / ineligible) and the full colle
 | -5 | Google | Data Science PhD Intern, 2027 | Switzerland | ❔ | 2026-08-20 | [Apply](https://www.adzuna.ch/details/5848973616) |
 
 <details>
-<summary>Not a summer fit (84) — 5+ months or starts Sept–March</summary>
+<summary>Not a summer fit (85) — 5+ months or starts Sept–March</summary>
 
 | Score | Company | Role | Location | Summer | Posted | Apply |
 |---|---|---|---|---|---|---|
@@ -473,6 +474,7 @@ Ranked by recommendation score. Triage (applied / ineligible) and the full colle
 | 9 | ⭐ Sanofi | stage 5 mois data sciences statistiques | Vitry-sur-Seine, France | ❌ not summer (5 mo) | 2026-12-05 | [Apply](https://www.adzuna.fr/details/5991326884) |
 | 9 | ⭐ Sanofi Group | stage 5 mois data sciences statistiques | Vitry-le-François, France | ❌ not summer (5 mo) | 2026-12-05 | [Apply](https://www.adzuna.fr/land/ad/5990718635) |
 | 5 | ⭐ Mistral AI | Applied AI, Forward Deployed Machine Learning Engineer - (Internship) | Paris, France | ❌ not summer (6 mo) | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/mistral.ai/fcdb8407-20b9-4179-81b6-f2ca2c79a39b) |
+| 0 | Bosch | Werkstudent im Fertigungsbereich Backend - Management Assistant (w/m/div.) | Reutlingen, Germany | ❌ not summer (6 mo) | 2026-12-09 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166245081) |
 | 0 | Bosch | Praktikum in Data Analytics und Automation | Wernau (Neckar), Germany | ❌ not summer (6 mo) | 2026-12-08 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165975204) |
 | 0 | ⭐ Amazon | Business Intelligence Intern Spain | Madrid, Spain | ❌ not summer (6 mo) | 2026-10-19 | [Apply](https://www.amazon.jobs/en/jobs/10582415/business-intelligence-intern-spain) |
 | -1 | Sia Partners | Stage de fin d'études - Cybersecurity Software Engineer | Paris, France | ❌ not summer (6 mo) | 2026-12-07 | [Apply](https://jobs.smartrecruiters.com/Sia/744000165800144) |
