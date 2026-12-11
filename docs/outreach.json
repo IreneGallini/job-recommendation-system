@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T11:59+00:00",
+ "generated_at": "2026-12-11T05:23+00:00",
  "contacts": [
   {
    "id": "satispay-tech-recruiter-talent-acquisition",
@@ -120,7 +120,7 @@
      "role_match": false
     }
    ],
-   "open_postings_total": 141
+   "open_postings_total": 142
   },
   {
    "id": "accenture-campus-recruiting-italy",
@@ -137,9 +137,14 @@
      "role": "Stage Data Engineer - F/H Clermont-Ferrand",
      "link": "https://www.adzuna.fr/details/5991313603",
      "role_match": true
+    },
+    {
+     "role": "Praktikum AI & Data (all genders)",
+     "link": "https://www.adzuna.at/details/5998057401",
+     "role_match": false
     }
    ],
-   "open_postings_total": 1
+   "open_postings_total": 2
   },
   {
    "id": "databricks-solutions-engineer-milan-office",
@@ -169,14 +174,9 @@
      "role": "stage 5 mois data sciences statistiques",
      "link": "https://www.adzuna.fr/details/5991326884",
      "role_match": true
-    },
-    {
-     "role": "stage 6 mois data ingénierie F/H",
-     "link": "https://www.adzuna.fr/details/5989634730",
-     "role_match": false
     }
    ],
-   "open_postings_total": 2
+   "open_postings_total": 1
   },
   {
    "id": "google-university-recruiter-emea",
@@ -298,9 +298,14 @@
      "role": "Stage : Data Analyst",
      "link": "https://www.adzuna.fr/details/5991323036",
      "role_match": true
+    },
+    {
+     "role": "Stage : Systèmes embarqués automobile : analyse technique, data et automatisation",
+     "link": "https://www.adzuna.fr/details/5996250797",
+     "role_match": false
     }
    ],
-   "open_postings_total": 1
+   "open_postings_total": 2
   }
  ]
 }
