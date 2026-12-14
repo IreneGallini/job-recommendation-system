@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T07:12+00:00",
+ "generated_at": "2026-12-14T02:56+00:00",
  "contacts": [
   {
    "id": "satispay-tech-recruiter-talent-acquisition",
@@ -171,12 +171,17 @@
    "priority": "high",
    "open_postings": [
     {
+     "role": "internship 6 months data science and AI content",
+     "link": "https://www.adzuna.fr/details/5999939773",
+     "role_match": true
+    },
+    {
      "role": "stage 5 mois data sciences statistiques",
      "link": "https://www.adzuna.fr/details/5991326884",
      "role_match": true
     }
    ],
-   "open_postings_total": 1
+   "open_postings_total": 2
   },
   {
    "id": "google-university-recruiter-emea",
@@ -198,9 +203,14 @@
      "role": "Data Science PhD Intern, 2027",
      "link": "https://www.adzuna.ch/details/5849979493",
      "role_match": true
+    },
+    {
+     "role": "Data Science PhD Intern, 2027",
+     "link": "https://www.adzuna.ch/details/5848973616",
+     "role_match": true
     }
    ],
-   "open_postings_total": 2
+   "open_postings_total": 3
   },
   {
    "id": "microsoft-university-recruiter-italy",
@@ -220,11 +230,16 @@
     },
     {
      "role": "Data Science - PhD Internship Opportunities",
+     "link": "https://www.adzuna.ch/details/6001901808",
+     "role_match": true
+    },
+    {
+     "role": "Data Science - PhD Internship Opportunities",
      "link": "https://www.adzuna.ch/details/5972362603",
      "role_match": true
     }
    ],
-   "open_postings_total": 2
+   "open_postings_total": 3
   },
   {
    "id": "apple-university-recruiter-emea",
