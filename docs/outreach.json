@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T23:52+00:00",
+ "generated_at": "2026-12-15T17:34+00:00",
  "contacts": [
   {
    "id": "satispay-tech-recruiter-talent-acquisition",
@@ -16,14 +16,9 @@
      "role": "People Experience & Development Intern",
      "link": "https://jobs.ashbyhq.com/satispay/dfa1807b-5dd2-47c1-a83c-8316c2082e29",
      "role_match": false
-    },
-    {
-     "role": "Revenue Operations Intern",
-     "link": "https://jobs.ashbyhq.com/satispay/5c4290cf-9588-4cd5-a7b3-f379376b35c2",
-     "role_match": false
     }
    ],
-   "open_postings_total": 2
+   "open_postings_total": 1
   },
   {
    "id": "prima-assicurazioni-engineering-manager-tech-recruiter",
@@ -125,7 +120,7 @@
      "role_match": false
     }
    ],
-   "open_postings_total": 143
+   "open_postings_total": 144
   },
   {
    "id": "accenture-campus-recruiting-italy",
@@ -137,14 +132,8 @@
    "careers_url": "https://www.accenture.com/it-it/careers",
    "notes": "",
    "priority": "high",
-   "open_postings": [
-    {
-     "role": "Praktikum AI & Data (all genders)",
-     "link": "https://www.adzuna.at/details/5998057401",
-     "role_match": false
-    }
-   ],
-   "open_postings_total": 1
+   "open_postings": [],
+   "open_postings_total": 0
   },
   {
    "id": "databricks-solutions-engineer-milan-office",
@@ -174,14 +163,9 @@
      "role": "internship 6 months data science and AI content",
      "link": "https://www.adzuna.fr/details/5999939773",
      "role_match": true
-    },
-    {
-     "role": "stage 5 mois data sciences statistiques",
-     "link": "https://www.adzuna.fr/details/5991326884",
-     "role_match": true
     }
    ],
-   "open_postings_total": 2
+   "open_postings_total": 1
   },
   {
    "id": "google-university-recruiter-emea",
@@ -224,11 +208,6 @@
    "priority": "high",
    "open_postings": [
     {
-     "role": "AI for Science Internship - AI for biomolecular modelling and simulation",
-     "link": "https://www.adzuna.de/details/5986551334",
-     "role_match": false
-    },
-    {
      "role": "Data Science - PhD Internship Opportunities",
      "link": "https://www.adzuna.ch/details/6001901808",
      "role_match": true
@@ -239,7 +218,7 @@
      "role_match": true
     }
    ],
-   "open_postings_total": 3
+   "open_postings_total": 2
   },
   {
    "id": "apple-university-recruiter-emea",
@@ -303,14 +282,8 @@
    "careers_url": "https://www.stellantis.com/en/careers",
    "notes": "",
    "priority": "normal",
-   "open_postings": [
-    {
-     "role": "Stage : Systèmes embarqués automobile : analyse technique, data et automatisation",
-     "link": "https://www.adzuna.fr/details/5996250797",
-     "role_match": false
-    }
-   ],
-   "open_postings_total": 1
+   "open_postings": [],
+   "open_postings_total": 0
   }
  ]
 }
