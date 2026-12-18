@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T21:38+00:00",
+ "generated_at": "2026-12-18T03:11+00:00",
  "contacts": [
   {
    "id": "satispay-tech-recruiter-talent-acquisition",
@@ -95,11 +95,6 @@
    "priority": "high",
    "open_postings": [
     {
-     "role": "2027 Software Dev Engineer Intern - Italy",
-     "link": "https://www.amazon.jobs/en/jobs/10555867/2027-software-dev-engineer-intern-italy",
-     "role_match": true
-    },
-    {
      "role": "(Physical) Security Specialist Intern -  2027 Internship",
      "link": "https://www.amazon.jobs/en/jobs/10573018/physical-security-specialist-intern-2027-internship",
      "role_match": false
@@ -118,9 +113,14 @@
      "role": "Process Improvement Specialist Intern - 2027  ",
      "link": "https://www.amazon.jobs/en/jobs/10558364/process-improvement-specialist-intern-2027",
      "role_match": false
+    },
+    {
+     "role": "Software Dev Engineer Intern",
+     "link": "https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-intern",
+     "role_match": true
     }
    ],
-   "open_postings_total": 149
+   "open_postings_total": 142
   },
   {
    "id": "accenture-campus-recruiting-italy",
@@ -160,6 +160,11 @@
    "priority": "high",
    "open_postings": [
     {
+     "role": "stage 3 à 6 mois data science et développement application",
+     "link": "https://www.adzuna.fr/details/6008611524",
+     "role_match": true
+    },
+    {
      "role": "internship 6 months data science and AI content",
      "link": "https://www.adzuna.fr/details/5999939773",
      "role_match": true
@@ -170,7 +175,7 @@
      "role_match": false
     }
    ],
-   "open_postings_total": 2
+   "open_postings_total": 3
   },
   {
    "id": "google-university-recruiter-emea",
@@ -192,14 +197,9 @@
      "role": "Data Science PhD Intern, 2027",
      "link": "https://www.adzuna.ch/details/5849979493",
      "role_match": true
-    },
-    {
-     "role": "Data Science PhD Intern, 2027",
-     "link": "https://www.adzuna.ch/details/5848973616",
-     "role_match": true
     }
    ],
-   "open_postings_total": 3
+   "open_postings_total": 2
   },
   {
    "id": "microsoft-university-recruiter-italy",
@@ -216,14 +216,9 @@
      "role": "Data Science - PhD Internship Opportunities",
      "link": "https://www.adzuna.ch/details/6001901808",
      "role_match": true
-    },
-    {
-     "role": "Data Science - PhD Internship Opportunities",
-     "link": "https://www.adzuna.ch/details/5972362603",
-     "role_match": true
     }
    ],
-   "open_postings_total": 2
+   "open_postings_total": 1
   },
   {
    "id": "apple-university-recruiter-emea",
