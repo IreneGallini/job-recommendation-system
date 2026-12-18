@@ -85,6 +85,7 @@ Ranked by recommendation score. Triage (applied / ineligible) and the full colle
 | 45 | Cloudflight | Internship Software Engineering (m/f/x) | Austria | ✅ summer (0.9 mo) | 2026-10-25 | [Apply](https://www.adzuna.at/details/5941541802) |
 | 45 | MongoDB | 2027 - Summer Software Engineer Intern, Dublin | Dublin, Ireland | ✅ summer (2.3 mo) | 2026-10-23 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8267099) |
 | 40 | ⭐ Amazon | Software Dev Engineer Intern | Berlin, Germany | ❔ | 2026-12-17 | [Apply](https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-intern) |
+| 40 | ⭐ Amazon | Software Dev Engineer Internship, Database,  DBS Redshift | Berlin, Germany | ❔ | 2026-12-17 | [Apply](https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-internship-database-dbs-redshift) |
 | 34 | ⭐ Philips | Werkstudent/ Praktikum Python Development & AI Data Science (all genders) | Germany | ❔ | 2026-11-29 | [Apply](https://www.adzuna.de/details/5982758508) |
 | 33 | ⭐ Amazon | 2027 Software Dev Engineer Internship, AWS EC2 | Berlin, Germany | ❔ | 2026-11-26 | [Apply](https://www.amazon.jobs/en/jobs/10615428/2027-software-dev-engineer-internship-aws-ec2) |
 | 30 | Forums Talents Handicap | Stage - Développeur(se) Full Stack - Energie & Télécom - Nantes | Loire-Atlantique, France | ❔ | 2026-12-17 | [Apply](https://www.adzuna.fr/details/6007553439) |
@@ -476,12 +477,13 @@ Ranked by recommendation score. Triage (applied / ineligible) and the full colle
 | -5 | Google | Data Science PhD Intern, 2027 | Zurich, Switzerland | ❔ | 2026-08-20 | [Apply](https://www.adzuna.ch/details/5849979493) |
 
 <details>
-<summary>Not a summer fit (68) — 5+ months or starts Sept–March</summary>
+<summary>Not a summer fit (69) — 5+ months or starts Sept–March</summary>
 
 | Score | Company | Role | Location | Summer | Posted | Apply |
 |---|---|---|---|---|---|---|
 | 40 | ⭐ Amazon | Business Intelligence Intern Italy | Milan, Italy | ❌ not summer (6 mo) | 2026-10-15 | [Apply](https://www.amazon.jobs/en/jobs/10579728/business-intelligence-intern-italy) |
 | 10 | ⭐ Sanofi | stage 3 à 6 mois data science et développement application | Montpellier, France | ❌ not summer (6 mo) | 2026-12-17 | [Apply](https://www.adzuna.fr/details/6008611524) |
+| 10 | ⭐ Amazon | Software Dev Engineer Internship, Amazon Linux | Dresden, Germany | ❌ not summer (5 mo) | 2026-12-17 | [Apply](https://www.amazon.jobs/en/jobs/10631868/software-dev-engineer-internship-amazon-linux) |
 | 8 | ⭐ Sanofi | internship 6 months data science and AI content | Lyon, France | ❌ not summer (6 mo) | 2026-12-11 | [Apply](https://www.adzuna.fr/details/5999939773) |
 | 2 | Roche | Machine Learning & AI Intern – Drug Discovery (Basel, 6 months) | Basel, Switzerland | ❌ not summer (6 mo) | 2026-12-10 | [Apply](https://www.adzuna.ch/details/5996866685) |
 | 2 | ⭐ Mistral AI | Applied AI, Forward Deployed Machine Learning Engineer - (Internship) | Paris, France | ❌ not summer (6 mo) | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/mistral.ai/fcdb8407-20b9-4179-81b6-f2ca2c79a39b) |
