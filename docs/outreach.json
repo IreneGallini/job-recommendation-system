@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T20:54+00:00",
+ "generated_at": "2026-12-21T03:07+00:00",
  "contacts": [
   {
    "id": "satispay-tech-recruiter-talent-acquisition",
@@ -132,8 +132,19 @@
    "careers_url": "https://www.accenture.com/it-it/careers",
    "notes": "",
    "priority": "high",
-   "open_postings": [],
-   "open_postings_total": 0
+   "open_postings": [
+    {
+     "role": "Internship - People, Data & Insights - No Experience Required",
+     "link": "https://www.adzuna.nl/land/ad/6013754281",
+     "role_match": false
+    },
+    {
+     "role": "Praktikum AI & Data (all genders)",
+     "link": "https://www.adzuna.at/details/5998057401",
+     "role_match": false
+    }
+   ],
+   "open_postings_total": 2
   },
   {
    "id": "databricks-solutions-engineer-milan-office",
@@ -170,12 +181,17 @@
      "role_match": true
     },
     {
+     "role": "stage 6 mois digitalisation industrielle et data management",
+     "link": "https://www.adzuna.fr/details/6012621589",
+     "role_match": false
+    },
+    {
      "role": "stage 6 mois data ingénierie F/H",
      "link": "https://www.adzuna.fr/details/6005739827",
      "role_match": false
     }
    ],
-   "open_postings_total": 3
+   "open_postings_total": 4
   },
   {
    "id": "google-university-recruiter-emea",
@@ -187,19 +203,8 @@
    "careers_url": "https://www.google.com/about/careers/applications/jobs/results/?location=Italy&target_level=INTERN_AND_APPRENTICE",
    "notes": "EMEA STEP / SWE intern applications usually open in autumn.",
    "priority": "high",
-   "open_postings": [
-    {
-     "role": "Software Engineering PhD Intern, 2027",
-     "link": "https://www.adzuna.ch/details/5850176241",
-     "role_match": true
-    },
-    {
-     "role": "Data Science PhD Intern, 2027",
-     "link": "https://www.adzuna.ch/details/5849979493",
-     "role_match": true
-    }
-   ],
-   "open_postings_total": 2
+   "open_postings": [],
+   "open_postings_total": 0
   },
   {
    "id": "microsoft-university-recruiter-italy",
