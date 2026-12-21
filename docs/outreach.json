@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T13:48+00:00",
+ "generated_at": "2026-12-21T23:56+00:00",
  "contacts": [
   {
    "id": "satispay-tech-recruiter-talent-acquisition",
@@ -45,6 +45,11 @@
    "priority": "high",
    "open_postings": [
     {
+     "role": "Merchant Risk Intern ",
+     "link": "https://job-boards.eu.greenhouse.io/scalapaysrl/jobs/5024103101",
+     "role_match": false
+    },
+    {
      "role": "Merchant Onboarding Intern (6-month Internship)",
      "link": "https://job-boards.eu.greenhouse.io/scalapaysrl/jobs/5076448101",
      "role_match": false
@@ -55,7 +60,7 @@
      "role_match": false
     }
    ],
-   "open_postings_total": 2
+   "open_postings_total": 3
   },
   {
    "id": "moneyfarm-data-engineering-team-lead",
@@ -120,7 +125,7 @@
      "role_match": true
     }
    ],
-   "open_postings_total": 147
+   "open_postings_total": 149
   },
   {
    "id": "accenture-campus-recruiting-italy",
