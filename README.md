@@ -455,7 +455,7 @@ Ranked by recommendation score. Triage (applied / ineligible) and the full colle
 | -5 | RIVR Technologies AG | Applied Scientist Intern - VLA and DATA, RIVR | Zurich, Switzerland | ❔ | 2026-11-11 | [Apply](https://www.adzuna.ch/details/5961446487) |
 
 <details>
-<summary>Not a summer fit (61) — 5+ months or starts Sept–March</summary>
+<summary>Not a summer fit (62) — 5+ months or starts Sept–March</summary>
 
 | Score | Company | Role | Location | Summer | Posted | Apply |
 |---|---|---|---|---|---|---|
@@ -514,6 +514,7 @@ Ranked by recommendation score. Triage (applied / ineligible) and the full colle
 | -10 | Datadog | Software Engineering Intern | Madrid, Spain | ❌ not summer | 2026-09-08 | [Apply](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161) |
 | -10 | Datadog | Software Engineering Intern | Paris, France | ❌ not summer (6 mo) | 2026-09-08 | [Apply](https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186) |
 | -10 | Excelia, SL | Prácticas Data Analyst | Boadilla del Monte, Spain | ❌ not summer (6 mo) | 2026-08-07 | [Apply](https://www.adzuna.es/details/5831947933) |
+| -15 | ⭐ Mistral AI | Applied Scientist (Internship), EMEA | Paris, France | ❌ not summer (6 mo) | 2026-12-23 | [Apply](https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c) |
 | -17 | Bosch | Praktikum als GenAI-Wissensassistent*in im Engineering (w/m/div.) | Wernau (Neckar), Germany | ❌ not summer (6 mo) | 2026-12-17 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167686517) |
 | -17 | Bosch | Internship in GenAI Knowledge Assistant for Engineering  | Wernau (Neckar), Germany | ❌ not summer (6 mo) | 2026-12-17 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167685135) |
 | -18 | Bosch | Praktikum im Bereich IoT, Software & GenAI (w/m/div.) | Munich, Germany | ❌ not summer (6 mo) | 2026-12-15 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167176000) |
