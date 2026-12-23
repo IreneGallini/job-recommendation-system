@@ -1,6 +1,5 @@
 {
   "ANYbotics": 24,
-  "Adzuna": 1285,
   "Airbnb": 196,
   "Alan": 117,
   "Amazon": 168,
@@ -9,7 +8,7 @@
   "BearingPoint": 100,
   "Biogen": 0,
   "BlockTech": 15,
-  "Bosch": 4957,
+  "Bosch": 4956,
   "Buddyfit": 3,
   "Celonis": 251,
   "Databricks": 729,
@@ -17,13 +16,13 @@
   "Deliveroo": 181,
   "Devoteam": 1010,
   "Ekimetrics": 29,
-  "Elastic": 318,
-  "ElevenLabs": 78,
-  "Eurofins": 2656,
+  "Elastic": 319,
+  "ElevenLabs": 75,
+  "Eurofins": 2658,
   "Gemmo": 0,
   "ION Group": 109,
   "Manex AI": 9,
-  "Mistral AI": 290,
+  "Mistral AI": 288,
   "Moneyfarm": 12,
   "MongoDB": 445,
   "Palantir": 315,
@@ -37,6 +36,6 @@
   "Scalapay": 9,
   "Shift Technology": 16,
   "Sia Partners": 525,
-  "SimplifyGitHubScraper": 1158,
-  "Stripe": 728
+  "SimplifyGitHubScraper": 1170,
+  "Stripe": 726
 }
