@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T22:20+00:00",
+ "generated_at": "2026-12-25T03:51+00:00",
  "contacts": [
   {
    "id": "satispay-tech-recruiter-talent-acquisition",
@@ -125,7 +125,7 @@
      "role_match": true
     }
    ],
-   "open_postings_total": 148
+   "open_postings_total": 147
   },
   {
    "id": "accenture-campus-recruiting-italy",
@@ -139,17 +139,12 @@
    "priority": "high",
    "open_postings": [
     {
-     "role": "Internship - People, Data & Insights - No Experience Required",
-     "link": "https://www.adzuna.nl/land/ad/6013754281",
-     "role_match": false
-    },
-    {
      "role": "Praktikum AI & Data (all genders)",
      "link": "https://www.adzuna.at/details/5998057401",
      "role_match": false
     }
    ],
-   "open_postings_total": 2
+   "open_postings_total": 1
   },
   {
    "id": "databricks-solutions-engineer-milan-office",

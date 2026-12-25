@@ -9,7 +9,7 @@
   "BearingPoint": 100,
   "Biogen": 0,
   "BlockTech": 15,
-  "Bosch": 4426,
+  "Bosch": 4349,
   "Buddyfit": 3,
   "Celonis": 249,
   "Databricks": 719,
@@ -18,7 +18,7 @@
   "Devoteam": 1014,
   "Ekimetrics": 29,
   "Elastic": 316,
-  "ElevenLabs": 69,
+  "ElevenLabs": 68,
   "Eurofins": 2669,
   "Gemmo": 0,
   "ION Group": 109,
@@ -37,6 +37,6 @@
   "Scalapay": 8,
   "Shift Technology": 16,
   "Sia Partners": 527,
-  "SimplifyGitHubScraper": 1175,
-  "Stripe": 724
+  "SimplifyGitHubScraper": 1170,
+  "Stripe": 721
 }
