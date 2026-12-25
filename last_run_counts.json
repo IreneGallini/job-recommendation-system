@@ -9,7 +9,7 @@
   "BearingPoint": 100,
   "Biogen": 0,
   "BlockTech": 15,
-  "Bosch": 4349,
+  "Bosch": 4077,
   "Buddyfit": 3,
   "Celonis": 249,
   "Databricks": 719,
@@ -18,7 +18,7 @@
   "Devoteam": 1014,
   "Ekimetrics": 29,
   "Elastic": 316,
-  "ElevenLabs": 68,
+  "ElevenLabs": 66,
   "Eurofins": 2669,
   "Gemmo": 0,
   "ION Group": 109,
@@ -26,6 +26,7 @@
   "Mistral AI": 289,
   "Moneyfarm": 12,
   "MongoDB": 441,
+  "P&G": 201,
   "Palantir": 315,
   "Perplexity": 152,
   "Prima Assicurazioni": 86,
@@ -37,6 +38,6 @@
   "Scalapay": 8,
   "Shift Technology": 16,
   "Sia Partners": 527,
-  "SimplifyGitHubScraper": 1170,
+  "SimplifyGitHubScraper": 1165,
   "Stripe": 721
 }
