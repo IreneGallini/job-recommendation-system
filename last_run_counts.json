@@ -9,10 +9,9 @@
   "BearingPoint": 100,
   "Biogen": 0,
   "BlockTech": 15,
-  "Bosch": 4054,
+  "Bosch": 4002,
   "Buddyfit": 3,
   "Celonis": 249,
-  "Cisco": 200,
   "Databricks": 719,
   "Datadog": 375,
   "Deliveroo": 182,
@@ -38,6 +37,6 @@
   "Scalapay": 8,
   "Shift Technology": 16,
   "Sia Partners": 527,
-  "SimplifyGitHubScraper": 1214,
+  "SimplifyGitHubScraper": 1273,
   "Stripe": 721
 }
